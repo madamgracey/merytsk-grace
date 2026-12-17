@@ -76,7 +76,6 @@
       "username": "Kdsusuxif",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$729cb13196e463c017c4032cb27ad944$816d82183abc5ba1fff15126eb1724866f264bd7226acdc9dc81ff9e4eb31373eeeb460986cbb739ed689c770bc77c006c6ad43781327293e31072f5495a4fd7",
       "referredBy": "lllloj",
       "packageId": "creator",
       "amount": 20500,
@@ -88,11 +87,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "ef3eb8bdf2eefb4f19116fdd474f066c96e4c3615c8daae47290fd6704e4ef48",
       "activation": true,
       "createdAt": "2026-12-17T13:28:07.416Z",
-      "processedAt": null,
+      "processedAt": "2026-12-17T13:28:58.633Z",
       "activationExpiresAt": "2026-12-17T13:58:07.000Z"
     }
   ]

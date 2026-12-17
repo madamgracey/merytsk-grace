@@ -3259,6 +3259,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T20:49:02.755Z",
       "activatedAt": "2026-12-17T20:55:43.399Z"
+    },
+    {
+      "id": "mt_user_1797541228455_f09e67da956a",
+      "firstName": "Clara",
+      "lastName": "Okwuegbu",
+      "fullName": "Clara Okwuegbu",
+      "name": "Clara Okwuegbu",
+      "email": "claraokwuegbu@icloud.con",
+      "phone": "+23407076065643",
+      "username": "Clara",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cbdc8ae67bbeb67efd06fba999a13ee8$d3bab16d1c6fdd577fbb0c2bd7887b9b6c13c7f3f393da899b3a801709c241100a628fc23598a925824b9a9ce440bf623db0ab0e95e26388a740e5f221e57079",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797540997357_312e69806aba254d",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T20:56:37.358Z",
+      "activatedAt": "2026-12-17T21:00:28.455Z"
     }
   ]
 }

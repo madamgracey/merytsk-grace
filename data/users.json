@@ -3099,6 +3099,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T16:47:48.673Z",
       "activatedAt": "2026-12-17T16:49:34.809Z"
+    },
+    {
+      "id": "mt_user_1797527326880_5d702533081f",
+      "firstName": "Binta",
+      "lastName": "Haruna",
+      "fullName": "Binta Haruna",
+      "name": "Binta Haruna",
+      "email": "harunabint85@gmail.com",
+      "phone": "+23409028508759",
+      "username": "haruna",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5e503dd27b4e58c6761d0d95ea6b2ad8$5463ca9f1fcc458f5d03b394728528fd73652fe78e976b75cbd4c8e99df58b675a3036e935dc131315b26d74a0afbf2b6927a3905c0b71f216707c1586b91ab9",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797526989346_01f803e541a08835",
+      "referredBy": "legendary3",
+      "createdAt": "2026-12-17T17:03:09.346Z",
+      "activatedAt": "2026-12-17T17:08:46.880Z"
     }
   ]
 }

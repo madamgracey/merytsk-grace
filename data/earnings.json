@@ -11945,10 +11945,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-17T21:34:44.042Z"
+        },
+        {
+          "id": "earn_upload_1797543313228_xhsbdigzyk",
+          "reference": "upload_2026-12-17_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-17T21:35:16.279Z"
         }
       ],
-      "total": 2180,
-      "updatedAt": "2026-12-17T21:34:44.042Z"
+      "total": 3270,
+      "updatedAt": "2026-12-17T21:35:16.279Z"
     }
   }
 }

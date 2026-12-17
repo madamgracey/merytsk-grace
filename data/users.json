@@ -2959,6 +2959,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T14:23:30.280Z",
       "activatedAt": "2026-12-17T14:35:34.039Z"
+    },
+    {
+      "id": "mt_user_1797519579487_6a5cddabbaed",
+      "firstName": "Judith",
+      "lastName": "Oluomachi",
+      "fullName": "Judith Oluomachi",
+      "name": "Judith Oluomachi",
+      "email": "juditholuomachi16@gmail.com",
+      "phone": "+23407010263430",
+      "username": "Judith",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$257414c707c93b9d69f0441763c0c5b8$a784f5b8d79c8ee0da26fbb6c2eefe63488027324380fbd4e25ce3bb8b740e0fd92465d4495375ba05dae797e852efea0e18bf90cec32883d68e8da771ef202a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797519430364_deaf6544829ec307",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T14:57:10.364Z",
+      "activatedAt": "2026-12-17T14:59:39.487Z"
     }
   ]
 }

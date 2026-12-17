@@ -400,8 +400,9 @@
       "bank": "First City Monument Bank",
       "accountNumber": "6665555555",
       "accountName": "Jjjjuuuuh",
-      "status": "Pending",
-      "createdAt": "2026-12-17T13:32:09.935Z"
+      "status": "Rejected",
+      "createdAt": "2026-12-17T13:32:09.935Z",
+      "processedAt": "2026-12-17T16:11:53.130Z"
     }
   ]
 }

@@ -3039,6 +3039,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T15:20:39.924Z",
       "activatedAt": "2026-12-17T15:23:07.466Z"
+    },
+    {
+      "id": "mt_user_1797521681176_fc335741b82f",
+      "firstName": "Elizabeth",
+      "lastName": "Christopher",
+      "fullName": "Elizabeth Christopher",
+      "name": "Elizabeth Christopher",
+      "email": "akasejacob416@gmail.com",
+      "phone": "+23407070707702",
+      "username": "lisa2026",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ee94a09685e4a224d7eda476e25cd141$58871fdf1400c517422b8a4688ed790a3d88e187fc6906faacde165d6369c9a5249437ecd4ad437ef1274c2f052810891d1cf3e78ccc3dcd2ea0d7d79f526941",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797521618550_12fecf03aca787f1",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T15:33:38.550Z",
+      "activatedAt": "2026-12-17T15:34:41.176Z"
     }
   ]
 }

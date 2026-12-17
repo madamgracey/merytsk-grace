@@ -3379,6 +3379,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T22:12:46.792Z",
       "activatedAt": "2026-12-17T22:14:55.536Z"
+    },
+    {
+      "id": "mt_user_1797547136671_e4394096e750",
+      "firstName": "Jumoke",
+      "lastName": "Ilori",
+      "fullName": "Jumoke Ilori",
+      "name": "Jumoke Ilori",
+      "email": "jumokejummyilori@gmail.com",
+      "phone": "+23408128309323",
+      "username": "jum",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a06969cefc1e62b72cee24ff4ba36ca1$5391f9ef27663a94b526658e1663fbe1cba22a0cf1af893e8858aa9a0356c2f0dd9bfccc0dfd6b885f26a6eceafc3db0c7943ced2f1bea514fca6d68a25fe2ac",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797547013538_54f113c72e77f9a2",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T22:36:53.538Z",
+      "activatedAt": "2026-12-17T22:38:56.671Z"
     }
   ]
 }

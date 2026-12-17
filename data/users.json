@@ -3019,6 +3019,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T15:16:45.096Z",
       "activatedAt": "2026-12-17T15:21:20.725Z"
+    },
+    {
+      "id": "mt_user_1797520987466_1317b87fe646",
+      "firstName": "Evelyn",
+      "lastName": "Alex",
+      "fullName": "Evelyn Alex",
+      "name": "Evelyn Alex",
+      "email": "evelynalex263@gmail.co",
+      "phone": "+23407011080227",
+      "username": "Evelyn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$aee7e0cbc2b2e818d9fc7da06ae0d905$76fd57d48e6264a7a381afe48dd16eb5bac0805d1ba5e8bc218670e27aaea1d0d7dd51c1d9b80901f576a89daa49c29796b914a9aabdaeaeb3c13b2d14a46cda",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797520839924_05bb069b201ea86c",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T15:20:39.924Z",
+      "activatedAt": "2026-12-17T15:23:07.466Z"
     }
   ]
 }

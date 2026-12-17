@@ -45,7 +45,6 @@
       "username": "Lllloj",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$3daf34c840ac7f82e0fcaa763f1fc59d$4392a9f7c53f4ce2eb0eb035770a86f236ccdbb259f98b3978f79eef08cc8721530ca92e61c077aa3c3c373d79c9d3575d0892b847bb69704d57e36569bbfb96",
       "referredBy": "",
       "packageId": "director",
       "amount": 10500,
@@ -57,11 +56,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "61684d39c7ad9effe3886191cd3d0eec4b3619792ce8ecdf0eea54c6caac5e92",
       "activation": true,
       "createdAt": "2026-12-17T13:25:25.321Z",
-      "processedAt": null,
+      "processedAt": "2026-12-17T13:26:38.221Z",
       "activationExpiresAt": "2026-12-17T13:55:25.000Z"
     }
   ]

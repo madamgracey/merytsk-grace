@@ -11973,6 +11973,20 @@
       ],
       "total": 5370,
       "updatedAt": "2026-12-17T21:35:45.856Z"
+    },
+    "mt_user_1797544354818_a2436a5a4c73": {
+      "transactions": [
+        {
+          "id": "earn_upload_1797544655396_48godyocox",
+          "reference": "upload_2026-12-17_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-17T21:57:31.397Z"
+        }
+      ],
+      "total": 1090,
+      "updatedAt": "2026-12-17T21:57:31.397Z"
     }
   }
 }

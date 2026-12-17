@@ -7,7 +7,7 @@ if(window.MerrytaskActivationV1)return;
 const root=document.getElementById("merrytask-activation");
 if(!root)return;
 
-const API="https://merytsk-ada.vercel.app";
+const API="https://merytsk-grace.vercel.app";
 
 const ACCOUNT_KEY="merrytask_demo_account_v1";
 const ACTIVATION_PREFIX="merrytask_activation_v1_";

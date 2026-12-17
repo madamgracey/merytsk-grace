@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T23:31:09.545Z",
+  "source": "dummyjson",
+  "tasks": [
+    {
+      "id": "2026-12-17-product-113-14",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Generic Motorcycle",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Knoll Saarinen Executive Conference Chair",
+        "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-24-5",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Fish Steak",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Red Nail Polish",
+        "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-103-120",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Apple HomePod Mini Cosmic Grey",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Vaseline Men Body and Face Lotion",
+        "image": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-66-148",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Microwave Oven",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Golf Ball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-64-51",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Knife",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Boxed Blender",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-35-92",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Potatoes",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Sports Sneakers Off White Red",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-53-189",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Chopping Board",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Red Shoes",
+        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-98-163",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Rolex Submariner Watch",
+        "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Girl Summer Dress",
+        "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
+        "emoji": "📦"
+      }
+    }
+  ]
+}

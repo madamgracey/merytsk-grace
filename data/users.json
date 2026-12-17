@@ -3359,6 +3359,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T22:05:20.924Z",
       "activatedAt": "2026-12-17T22:07:01.583Z"
+    },
+    {
+      "id": "mt_user_1797545695536_d6820f674c7d",
+      "firstName": "marvelousomorondion@gmail.co",
+      "lastName": "How do u",
+      "fullName": "marvelousomorondion@gmail.co How do u",
+      "name": "marvelousomorondion@gmail.co How do u",
+      "email": "marvelousomorondion@gmail.com",
+      "phone": "+23408101323731",
+      "username": "gjfhfcb",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ff0b318281cfcabd70e2ab21c068712c$0d852e58c49fb57af2f595eb02ed4bc1a79b58b2db0a09db10bb42257ea2f729a441513da83585dba4ba31feae2bc5ef85bc53dc14747bf2a7f9b2d1ed3fbdc6",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797545566792_783adb09209d6a2a",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T22:12:46.792Z",
+      "activatedAt": "2026-12-17T22:14:55.536Z"
     }
   ]
 }

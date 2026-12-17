@@ -2899,6 +2899,26 @@
       "referredBy": "",
       "createdAt": "2026-12-17T13:25:25.321Z",
       "activatedAt": "2026-12-17T13:26:38.221Z"
+    },
+    {
+      "id": "mt_user_1797514138633_9b7514ca2854",
+      "firstName": "Cn",
+      "lastName": "Jfh",
+      "fullName": "Cn Jfh",
+      "name": "Cn Jfh",
+      "email": "jdjs@gmail.com",
+      "phone": "+23408126424372",
+      "username": "Kdsusuxif",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$729cb13196e463c017c4032cb27ad944$816d82183abc5ba1fff15126eb1724866f264bd7226acdc9dc81ff9e4eb31373eeeb460986cbb739ed689c770bc77c006c6ad43781327293e31072f5495a4fd7",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797514087416_dbcee3936b5892cf",
+      "referredBy": "lllloj",
+      "createdAt": "2026-12-17T13:28:07.416Z",
+      "activatedAt": "2026-12-17T13:28:58.633Z"
     }
   ]
 }

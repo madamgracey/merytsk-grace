@@ -3299,6 +3299,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T20:42:25.372Z",
       "activatedAt": "2026-12-17T21:01:02.267Z"
+    },
+    {
+      "id": "mt_user_1797541937592_697b05797ae9",
+      "firstName": "Sandra",
+      "lastName": "Benjamin",
+      "fullName": "Sandra Benjamin",
+      "name": "Sandra Benjamin",
+      "email": "darianpeace2026@gmail.com",
+      "phone": "+23408167879198",
+      "username": "sandra23",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$20687eb9237c04caba75be08acdc1b71$8e99e2440ad4e08e99edfe55aba86dea0958bf415b749024b96850dcd80b59b5b1e650e8a6a999ec29cfd483217d683104bde9c2738f3facbfc77bbd0c167636",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797541868147_e4e6efbcd8465192",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T21:11:08.147Z",
+      "activatedAt": "2026-12-17T21:12:17.592Z"
     }
   ]
 }

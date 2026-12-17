@@ -3339,6 +3339,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T21:51:41.811Z",
       "activatedAt": "2026-12-17T21:52:34.818Z"
+    },
+    {
+      "id": "mt_user_1797545221583_6a4025431341",
+      "firstName": "Wasiu sodiq",
+      "lastName": "Adeshina",
+      "fullName": "Wasiu sodiq Adeshina",
+      "name": "Wasiu sodiq Adeshina",
+      "email": "wasiusodiq480@gmail.com",
+      "phone": "+23407057413385",
+      "username": "soskidarts",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$dc312edc04583e23c1c1cfb8f94c0796$032aff0fd6ea7e24cd27a9812abfd8a5196794498c5b45a7694879f5c22a6383cc3f5efff221a0f952d5509bf9905ae48001afc5f5a7826a367293cd9ba09fb5",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797545120924_4bffb75ff3723920",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T22:05:20.924Z",
+      "activatedAt": "2026-12-17T22:07:01.583Z"
     }
   ]
 }

@@ -3139,6 +3139,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T17:45:09.376Z",
       "activatedAt": "2026-12-17T17:48:47.597Z"
+    },
+    {
+      "id": "mt_user_1797535275123_91dbca0aebd1",
+      "firstName": "Alabi",
+      "lastName": "Josiah",
+      "fullName": "Alabi Josiah",
+      "name": "Alabi Josiah",
+      "email": "oluwatimileyinalabi581@gmail.com",
+      "phone": "+23407035185149",
+      "username": "Josiah12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b99190ca33815cbb811231b01e923ffc$01b26ccffdb01b245f1b9ececaa9e799026e11e96e82bf90c9a4fd9b70b3a7260ea1a27900520bce2fd9039424ef5dc8e1baaa1bd6b34cbd39015c8224f0cc52",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797534827433_7cc34ac672044ed8",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T19:13:47.433Z",
+      "activatedAt": "2026-12-17T19:21:15.123Z"
     }
   ]
 }

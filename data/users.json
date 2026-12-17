@@ -3399,6 +3399,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T22:36:53.538Z",
       "activatedAt": "2026-12-17T22:38:56.671Z"
+    },
+    {
+      "id": "mt_user_1797547863295_6639c07bae33",
+      "firstName": "Mutiat",
+      "lastName": "Adejoke",
+      "fullName": "Mutiat Adejoke",
+      "name": "Mutiat Adejoke",
+      "email": "ayomideadeleye877@gmail.com",
+      "phone": "+23409028101581",
+      "username": "Adejoke12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4cd93c34ef322f6890da257665dbf093$9220edd2dbe49d1790e875eff713df13d41ffccccba8c1789022c624e713ff9d60585078e76c281fe349ff76912849bb1f4b04ffd5a7afa5aaec0da76d862081",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797547735144_ac7f326a4cae9b18",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T22:48:55.144Z",
+      "activatedAt": "2026-12-17T22:51:03.295Z"
     }
   ]
 }

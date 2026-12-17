@@ -3319,6 +3319,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T21:11:08.147Z",
       "activatedAt": "2026-12-17T21:12:17.592Z"
+    },
+    {
+      "id": "mt_user_1797544354818_a2436a5a4c73",
+      "firstName": "Mgbodim",
+      "lastName": "Paschal",
+      "fullName": "Mgbodim Paschal",
+      "name": "Mgbodim Paschal",
+      "email": "paschalmgbodim@gmail.com",
+      "phone": "+23409131753915",
+      "username": "Pasky28",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5ddb3fa8e7d5cd629c5a5bef4c0f1329$b3123f949d0b409184e9f65d42398bb7be4b4239fb663f9ad16e181e0e6c350c60c68c1efe69a6ed7de82525dbedd276cf9cab223b13e72ac8294fd27adcd85b",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797544301811_c9d2ae9ce63f6dc9",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T21:51:41.811Z",
+      "activatedAt": "2026-12-17T21:52:34.818Z"
     }
   ]
 }

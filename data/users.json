@@ -3239,6 +3239,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T20:28:59.359Z",
       "activatedAt": "2026-12-17T20:39:48.164Z"
+    },
+    {
+      "id": "mt_user_1797540943399_500241239e45",
+      "firstName": "Sunday",
+      "lastName": "Peace",
+      "fullName": "Sunday Peace",
+      "name": "Sunday Peace",
+      "email": "jeweljenny475@gmail.com",
+      "phone": "+23408110587857",
+      "username": "Jennifer12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5ae09b10714fdefaf4828ca264de6a34$ac804181dedfef2a688899243f317fff77a2cc9b40005c3d058c23faa6a1ff56bd7e60023fcf31b9f1114defbc07e046aa3274345da75f55654efb920490caf9",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797540542755_78c7b73f123c2d08",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T20:49:02.755Z",
+      "activatedAt": "2026-12-17T20:55:43.399Z"
     }
   ]
 }

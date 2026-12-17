@@ -2879,6 +2879,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-16T23:36:17.979Z",
       "activatedAt": "2026-12-16T23:41:15.026Z"
+    },
+    {
+      "id": "mt_user_1797513998221_b68dad5e2e30",
+      "firstName": "Mlkkk",
+      "lastName": "Kokj",
+      "fullName": "Mlkkk Kokj",
+      "name": "Mlkkk Kokj",
+      "email": "ohjg@gmail.com",
+      "phone": "+23408106652488",
+      "username": "Lllloj",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3daf34c840ac7f82e0fcaa763f1fc59d$4392a9f7c53f4ce2eb0eb035770a86f236ccdbb259f98b3978f79eef08cc8721530ca92e61c077aa3c3c373d79c9d3575d0892b847bb69704d57e36569bbfb96",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797513925321_3a848d4336fd1ce3",
+      "referredBy": "",
+      "createdAt": "2026-12-17T13:25:25.321Z",
+      "activatedAt": "2026-12-17T13:26:38.221Z"
     }
   ]
 }

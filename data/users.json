@@ -2919,6 +2919,26 @@
       "referredBy": "lllloj",
       "createdAt": "2026-12-17T13:28:07.416Z",
       "activatedAt": "2026-12-17T13:28:58.633Z"
+    },
+    {
+      "id": "mt_user_1797517037616_0513d76d9fea",
+      "firstName": "Alicee",
+      "lastName": "Asuquod",
+      "fullName": "Alicee Asuquod",
+      "name": "Alicee Asuquod",
+      "email": "aliceasuquo12@gmail.com",
+      "phone": "+23407010832576",
+      "username": "Aliceeasu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9ab2ab1869722fab80b6d659c59a378f$a607b2b11f056988c2a1b017847862df2ae090a62deeaae2f71661daa24b0dde176c089dcf691abfba3e6a48aff878d759303d97bda1610b59d171a6debe0335",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797516703872_1e48ebec8ad5b640",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T14:11:43.872Z",
+      "activatedAt": "2026-12-17T14:17:17.616Z"
     }
   ]
 }

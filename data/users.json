@@ -2939,6 +2939,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T14:11:43.872Z",
       "activatedAt": "2026-12-17T14:17:17.616Z"
+    },
+    {
+      "id": "mt_user_1797518134039_fd442cfc6c01",
+      "firstName": "Purity",
+      "lastName": "Ogbeide",
+      "fullName": "Purity Ogbeide",
+      "name": "Purity Ogbeide",
+      "email": "purityuwaila2009@gmail.com",
+      "phone": "+23407034738845",
+      "username": "purity07",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$899606e354369950f8b9770ce38cfb9f$adb6d2f210bc4a2dc5cde842c00959a06a5b595afe1f5e56c58b6078368f5bdf3c3a1a574d5fd3e1203b8bf36049f70be9b75c21d5409296db50566064e5eb5a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797517410280_68e0eec188bbc3f8",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T14:23:30.280Z",
+      "activatedAt": "2026-12-17T14:35:34.039Z"
     }
   ]
 }

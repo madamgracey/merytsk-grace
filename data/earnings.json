@@ -11301,10 +11301,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-17T23:16:40.004Z"
+        },
+        {
+          "id": "earn_upload_1797549415820_k6seooawgu",
+          "reference": "upload_2026-12-18_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-17T23:16:57.930Z"
         }
       ],
-      "total": 24590,
-      "updatedAt": "2026-12-17T23:16:40.004Z"
+      "total": 25680,
+      "updatedAt": "2026-12-17T23:16:57.930Z"
     },
     "mt_user_1797461379640_81969fb853b5": {
       "transactions": [

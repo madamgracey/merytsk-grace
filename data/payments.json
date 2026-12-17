@@ -1803,7 +1803,6 @@
       "username": "sandra23",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$20687eb9237c04caba75be08acdc1b71$8e99e2440ad4e08e99edfe55aba86dea0958bf415b749024b96850dcd80b59b5b1e650e8a6a999ec29cfd483217d683104bde9c2738f3facbfc77bbd0c167636",
       "referredBy": "queen01",
       "packageId": "novice",
       "amount": 5500,
@@ -1815,11 +1814,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "e22dc362e9f2fd660b22abbd69cd067f3730ad4e97209060c807fd50ff013e79",
       "activation": true,
       "createdAt": "2026-12-17T21:11:08.147Z",
-      "processedAt": null,
+      "processedAt": "2026-12-17T21:12:17.592Z",
       "activationExpiresAt": "2026-12-17T21:41:08.000Z"
     }
   ]

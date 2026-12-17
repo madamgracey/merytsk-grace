@@ -387,8 +387,9 @@
       "bank": "OPay",
       "accountNumber": "9152376304",
       "accountName": "Adeoye Lateefat oluwanisola",
-      "status": "Pending",
-      "createdAt": "2026-12-16T15:54:35.687Z"
+      "status": "Rejected",
+      "createdAt": "2026-12-16T15:54:35.687Z",
+      "processedAt": "2026-12-17T16:13:25.849Z"
     },
     {
       "id": "MTP_1797514329935_fc5fc979",

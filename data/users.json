@@ -3199,6 +3199,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T19:40:17.335Z",
       "activatedAt": "2026-12-17T19:43:00.567Z"
+    },
+    {
+      "id": "mt_user_1797537974803_f2e9c3b88679",
+      "firstName": "Emmanuel",
+      "lastName": "King",
+      "fullName": "Emmanuel King",
+      "name": "Emmanuel King",
+      "email": "emmanuelking0@gmail.com",
+      "phone": "+23408161630740",
+      "username": "emmzyco",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$81e043758a78953cc5e318c0953dd425$55e34326a1774f514d8021bffd07b9618cbbb0ed826d7602889c8a9e819287aa6961a10ff46ac216e07fa2871fd8a1e649aa5379d3a040830b6fc4bce68867b7",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797537872907_c51ee0ea226c9e95",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T20:04:32.907Z",
+      "activatedAt": "2026-12-17T20:06:14.803Z"
     }
   ]
 }

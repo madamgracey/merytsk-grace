@@ -3079,6 +3079,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T16:05:07.058Z",
       "activatedAt": "2026-12-17T16:07:58.488Z"
+    },
+    {
+      "id": "mt_user_1797526174809_72dd90c97f42",
+      "firstName": "Favour",
+      "lastName": "Maxwell",
+      "fullName": "Favour Maxwell",
+      "name": "Favour Maxwell",
+      "email": "favourmax895@gmail.com",
+      "phone": "+23409127442343",
+      "username": "bubblebill",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$569b5f8fd7e176a6f27ade4e3c0e534a$62c7c0655ab825455b951b753ada55e419088d21373670508823747edd04a05fa739e39110ccb9144e00dd7649fb0021d9391aefc92664f7aa3c517d7505172e",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797526068673_b0c605a05b986cde",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T16:47:48.673Z",
+      "activatedAt": "2026-12-17T16:49:34.809Z"
     }
   ]
 }

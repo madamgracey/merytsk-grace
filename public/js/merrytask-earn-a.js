@@ -33,10 +33,10 @@ const DEFAULT_RECOMMENDATION_REWARD = 1050;
 const TIME_ZONE = "Africa/Lagos";
 
 const RECOMMENDATION_API =
-  "https://merytsk-ada.vercel.app/api/recommendation-tasks";
+  "https://merytsk-grace.vercel.app/api/recommendation-tasks";
 
 const EARNINGS_API =
-  "https://merytsk-ada.vercel.app/api/earnings";
+  "https://merytsk-grace.vercel.app/api/earnings";
 
 const PACKAGES = {
   creator: { upload: 6, recommend: 8 },

@@ -2999,6 +2999,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T14:59:09.524Z",
       "activatedAt": "2026-12-17T15:05:28.530Z"
+    },
+    {
+      "id": "mt_user_1797520880725_7ac781faad2a",
+      "firstName": "Chukwu",
+      "lastName": "izi",
+      "fullName": "Chukwu izi",
+      "name": "Chukwu izi",
+      "email": "chukukai23@gmail.com",
+      "phone": "+23408080546779",
+      "username": "Chukwuaa12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6b38fd725285b4c8efbe946cac3c03e1$3bcb036ea0bddf24a499b9ef8ad053b7755d583a641b89e477b1a863fcce688a034da654289e55730b5ce95d4f22d44b09f3997192699899955f2ed08554cb56",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797520605096_337e85b766753af9",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T15:16:45.096Z",
+      "activatedAt": "2026-12-17T15:21:20.725Z"
     }
   ]
 }

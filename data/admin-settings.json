@@ -20,7 +20,7 @@
     "winningAmount": 1000
   },
   "referralPayouts": {
-    "enabled": false
+    "enabled": true
   },
   "loanSettings": {},
   "withdrawalEnabled": true

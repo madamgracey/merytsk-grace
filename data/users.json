@@ -3059,6 +3059,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T15:33:38.550Z",
       "activatedAt": "2026-12-17T15:34:41.176Z"
+    },
+    {
+      "id": "mt_user_1797523678488_43b3d595a59a",
+      "firstName": "Ugwu",
+      "lastName": "Fidelis",
+      "fullName": "Ugwu Fidelis",
+      "name": "Ugwu Fidelis",
+      "email": "donmanny247@gmail.com",
+      "phone": "+23408079532970",
+      "username": "donmanny24",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6109607b94d243a5dd4b75da482c9ba9$3f063e1014ed90a7b3797048fa815711c1bab733fbe420fde47f617cb9d912f0538ba5fdfdd01fc7e6830ccc536db193f6e10c34b6592429c1020cde8522ac87",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797523507058_dbf800dede54f3a5",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T16:05:07.058Z",
+      "activatedAt": "2026-12-17T16:07:58.488Z"
     }
   ]
 }

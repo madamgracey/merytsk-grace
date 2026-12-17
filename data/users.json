@@ -3119,6 +3119,26 @@
       "referredBy": "legendary3",
       "createdAt": "2026-12-17T17:03:09.346Z",
       "activatedAt": "2026-12-17T17:08:46.880Z"
+    },
+    {
+      "id": "mt_user_1797529727597_7318d248239f",
+      "firstName": "Anita",
+      "lastName": "Ogunbor",
+      "fullName": "Anita Ogunbor",
+      "name": "Anita Ogunbor",
+      "email": "anitaogunbor775@gmail.com",
+      "phone": "+23408105813279",
+      "username": "Annieluv",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$daf72258cd8c9d186f8afc6d0bc4a58d$99f3df8d1cf540a1bb2ee0b97158ae796ffc49aad1132c846778615890d5c54914b4433430ed7bac0f4be80c33a04866deaedfc1a33c339f30ca546555bfac6d",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797529509376_611a367f350b2c1a",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-17T17:45:09.376Z",
+      "activatedAt": "2026-12-17T17:48:47.597Z"
     }
   ]
 }

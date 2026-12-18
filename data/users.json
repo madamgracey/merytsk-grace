@@ -3539,6 +3539,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T19:50:32.941Z",
       "activatedAt": "2026-12-18T19:52:35.428Z"
+    },
+    {
+      "id": "mt_user_1797625822502_f535888b6f8c",
+      "firstName": "Jesse",
+      "lastName": "Vincent",
+      "fullName": "Jesse Vincent",
+      "name": "Jesse Vincent",
+      "email": "vincentjesse155@gmail.com",
+      "phone": "+23409036623435",
+      "username": "Jesse12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$32fa6e19e4509bafd488d5dd0736ce13$eba9a3e63190189bc5555d04ee0df78241d76fa8d2ca3a1941d682685fbcbff6e3fdee6ce58f425fc977d9be98febc22addf0ed5559abceb6102ddf3e7919b64",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797625550291_2dfe3a9981f6980f",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T20:25:50.291Z",
+      "activatedAt": "2026-12-18T20:30:22.502Z"
     }
   ]
 }

@@ -3479,6 +3479,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T10:37:37.689Z",
       "activatedAt": "2026-12-18T10:39:01.256Z"
+    },
+    {
+      "id": "mt_user_1797590586966_cf88f4555b02",
+      "firstName": "Onyinye",
+      "lastName": "Love",
+      "fullName": "Onyinye Love",
+      "name": "Onyinye Love",
+      "email": "tonytomuchenna@gmail.com",
+      "phone": "+23407075981077",
+      "username": "annabel1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3767503f9b5aeac153775b8ae0b2c496$61a898187fc638047ab0f156bf7648d17e48804d9ae7e690ddcc74c3d561248b37cd210226fac0d17a563585947c137bd3edec3086c74f16e517a8dcf0018960",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797590533476_53a54b5f67cabea5",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T10:42:13.476Z",
+      "activatedAt": "2026-12-18T10:43:06.966Z"
     }
   ]
 }

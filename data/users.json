@@ -3559,6 +3559,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T20:25:50.291Z",
       "activatedAt": "2026-12-18T20:30:22.502Z"
+    },
+    {
+      "id": "mt_user_1797626342867_070f7664f66d",
+      "firstName": "Gift",
+      "lastName": "Woyenghikipremi",
+      "fullName": "Gift Woyenghikipremi",
+      "name": "Gift Woyenghikipremi",
+      "email": "giftwoyenghikipremi@gmail.com",
+      "phone": "+23409024344466",
+      "username": "gifted",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$11ded16903f3a7333d71a91e24caf072$d6ea8de2b91f2fec06cd9f23927b060e738a6103c1e9754a6b5239b7eb33033575e1076c3feddab60ac6645a51587b39ee03442841186a4c4361f7eb652958ba",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797626222015_2ef011eeb1adaf13",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T20:37:02.015Z",
+      "activatedAt": "2026-12-18T20:39:02.867Z"
     }
   ]
 }

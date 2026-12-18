@@ -3519,6 +3519,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T17:29:59.969Z",
       "activatedAt": "2026-12-18T17:30:56.870Z"
+    },
+    {
+      "id": "mt_user_1797623555428_e0d307983322",
+      "firstName": "Domain",
+      "lastName": "Titian",
+      "fullName": "Domain Titian",
+      "name": "Domain Titian",
+      "email": "godslighdominion@gmail.com",
+      "phone": "+23407089366886",
+      "username": "domain",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3253806e717481ab4fed06b66bea0f53$d5a04a5ae8beacfe2df6c6e6fbc1076a725f0d6d31eba31517f6a72eed9ae809474b36dfe23ed601d4a8d44eda8d847a692b89ae9b81fabcb530fffdb9aca3a5",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797623432941_b6537e1a9d8d61a6",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T19:50:32.941Z",
+      "activatedAt": "2026-12-18T19:52:35.428Z"
     }
   ]
 }

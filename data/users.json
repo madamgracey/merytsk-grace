@@ -3499,6 +3499,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T10:42:13.476Z",
       "activatedAt": "2026-12-18T10:43:06.966Z"
+    },
+    {
+      "id": "mt_user_1797615056870_66cf680b0d27",
+      "firstName": "Precious",
+      "lastName": "Nnenna",
+      "fullName": "Precious Nnenna",
+      "name": "Precious Nnenna",
+      "email": "amarachigoodness58@gmail.com",
+      "phone": "+23409117476982",
+      "username": "Nady2244",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2ac48405f6a42ee19ae16e296a697844$d907cf7aad778650881c9241d7fe827599b9eee12f2eb836747b59eb0131bcaa062a5853e406bb9c02918141563829908a5fa063a141c8bec839ebf0b8572e52",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797614999969_4cfc9fd9a99f33fe",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T17:29:59.969Z",
+      "activatedAt": "2026-12-18T17:30:56.870Z"
     }
   ]
 }

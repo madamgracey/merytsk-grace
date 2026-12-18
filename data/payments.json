@@ -1880,12 +1880,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b1d09b641c05569272f585b0508bf053e7cb5a98d4e65f3dbc38266f646046a1",
       "activation": true,
       "createdAt": "2026-12-17T21:27:33.692Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-17T21:57:33.000Z"
+      "activationExpiresAt": "2026-12-17T21:57:33.000Z",
+      "supersededAt": "2026-12-18T10:42:13.476Z"
     },
     {
       "id": "mt_1797543803859_c8d1595c9aab82ef",
@@ -2856,6 +2857,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797590533476_53a54b5f67cabea5",
+      "reference": "MVTPGC20261218114212bcaed54d",
+      "customerName": "Onyinye Love",
+      "firstName": "Onyinye",
+      "lastName": "Love",
+      "fullName": "Onyinye Love",
+      "name": "Onyinye Love",
+      "email": "tonytomuchenna@gmail.com",
+      "phone": "+23407075981077",
+      "username": "annabel1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3767503f9b5aeac153775b8ae0b2c496$61a898187fc638047ab0f156bf7648d17e48804d9ae7e690ddcc74c3d561248b37cd210226fac0d17a563585947c137bd3edec3086c74f16e517a8dcf0018960",
+      "referredBy": "queen01",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "1621126836",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "6dd7557e54966d1a34828a03d00ec42e31c8a7aaf2ca31682c4a67c672eedf72",
+      "activation": true,
+      "createdAt": "2026-12-18T10:42:13.476Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T11:12:13.000Z"
     }
   ]
 }

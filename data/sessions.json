@@ -1806,10 +1806,10 @@
     "active": true
   },
   {
-    "tokenHash": "7847b553828555a9682d681d2eec6921eee6596e674a7d7871bc3f10bd10fa4f",
-    "userId": "mt_user_1797281176752_ad3e0077d8fb",
-    "createdAt": "2026-12-18T21:52:05.304Z",
-    "expiresAt": "2027-01-17T21:52:05.304Z",
+    "tokenHash": "22b7f0bd7b338a1fb2f7a71b9a1001030e36464a35ab44b31e7d383019077632",
+    "userId": "mt_user_1797464475026_db797d17a122",
+    "createdAt": "2026-12-18T21:52:39.575Z",
+    "expiresAt": "2027-01-17T21:52:39.575Z",
     "active": true
   }
 ]

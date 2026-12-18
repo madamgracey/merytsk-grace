@@ -3619,6 +3619,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T21:19:42.415Z",
       "activatedAt": "2026-12-18T21:26:54.416Z"
+    },
+    {
+      "id": "mt_user_1797629358148_5b525300cd08",
+      "firstName": "Yaya lbrahim",
+      "lastName": "Yusuf",
+      "fullName": "Yaya lbrahim Yusuf",
+      "name": "Yaya lbrahim Yusuf",
+      "email": "jamesderick324@gmail.com",
+      "phone": "+23408054290222",
+      "username": "Usman123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6309573a585f4ac43866ec8a27df7e8e$6a0bd3eeb15e0d4d435fbe953524a4377b38c60b4469c96d47e463fe2bd82e1e2f650379f7e9c8c09d7cb55d0eb1a4c92657e1772293376d6b2f67701f64481e",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797629262676_5cc0004e0302c004",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T21:27:42.676Z",
+      "activatedAt": "2026-12-18T21:29:18.148Z"
     }
   ]
 }

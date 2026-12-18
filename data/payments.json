@@ -3469,7 +3469,6 @@
       "username": "gifted",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$11ded16903f3a7333d71a91e24caf072$d6ea8de2b91f2fec06cd9f23927b060e738a6103c1e9754a6b5239b7eb33033575e1076c3feddab60ac6645a51587b39ee03442841186a4c4361f7eb652958ba",
       "referredBy": "queen01",
       "packageId": "trial",
       "amount": 3500,
@@ -3481,11 +3480,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "2ba217f163ea7d7c2443ffbd31cfc920ae62f669b64c38338fc64d0ea3f6f626",
       "activation": true,
       "createdAt": "2026-12-18T20:37:02.015Z",
-      "processedAt": null,
+      "processedAt": "2026-12-18T20:39:02.867Z",
       "activationExpiresAt": "2026-12-18T21:07:01.000Z"
     }
   ]

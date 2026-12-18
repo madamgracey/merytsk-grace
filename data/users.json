@@ -3419,6 +3419,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-17T22:48:55.144Z",
       "activatedAt": "2026-12-17T22:51:03.295Z"
+    },
+    {
+      "id": "mt_user_1797572593203_19e322bd6aab",
+      "firstName": "Ubah",
+      "lastName": "Miracle",
+      "fullName": "Ubah Miracle",
+      "name": "Ubah Miracle",
+      "email": "kutijunior40@gmail.com",
+      "phone": "+23409065602392",
+      "username": "Kutijunior",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bfa3cded475fd125078265454f0d73fb$809972fc7b59978107abd4abe91715607b2a898d19fa1e09b0f910aad7098a1ea36a7da6f4c672408199b93f19cc6918a933c545e545071dacb1662c95b7f0f2",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797572361051_65f3de8f92ac609f",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T05:39:21.051Z",
+      "activatedAt": "2026-12-18T05:43:13.203Z"
     }
   ]
 }

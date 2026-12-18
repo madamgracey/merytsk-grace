@@ -3599,6 +3599,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T21:03:03.759Z",
       "activatedAt": "2026-12-18T21:04:42.998Z"
+    },
+    {
+      "id": "mt_user_1797629214416_74ada70902ac",
+      "firstName": "Lebeni",
+      "lastName": "Tokpomi",
+      "fullName": "Lebeni Tokpomi",
+      "name": "Lebeni Tokpomi",
+      "email": "tokpomilebenipop@gmail.com",
+      "phone": "+23407078194827",
+      "username": "Amodo123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$42d3ba3e717337825b768fb6e815d397$178d51444bba28b8093cf073e53de2d848a16ea8819ccadaa9e8b05a7550219fe5d99d440e9cbc5b2244c6427de85edb17e4c14d263f441e7d1520f9ed1c2672",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797628782414_590d0b666e7c93df",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T21:19:42.415Z",
+      "activatedAt": "2026-12-18T21:26:54.416Z"
     }
   ]
 }

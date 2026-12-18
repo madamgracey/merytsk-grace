@@ -3439,6 +3439,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T05:39:21.051Z",
       "activatedAt": "2026-12-18T05:43:13.203Z"
+    },
+    {
+      "id": "mt_user_1797574823088_72d35b1307a8",
+      "firstName": "Chomi",
+      "lastName": "Chocolate",
+      "fullName": "Chomi Chocolate",
+      "name": "Chomi Chocolate",
+      "email": "chomichocolatehelenchioma@gmail.com",
+      "phone": "+23409043960556",
+      "username": "chomicho",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$537beeae006fc63c0c4f175fec34f636$62c15045e4182b25523b1c9ca5e149cceae7a76d994e15b2af48829a8dc5964d8dea53a31e4a06336abb75a321582c9b59b457b0323326d73a9e214f1d9f773a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797574588196_c71a64f728da4524",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T06:16:28.196Z",
+      "activatedAt": "2026-12-18T06:20:23.087Z"
     }
   ]
 }

@@ -3579,6 +3579,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T20:37:02.015Z",
       "activatedAt": "2026-12-18T20:39:02.867Z"
+    },
+    {
+      "id": "mt_user_1797627882998_94ebde05fc3d",
+      "firstName": "Ayomide",
+      "lastName": "Esther",
+      "fullName": "Ayomide Esther",
+      "name": "Ayomide Esther",
+      "email": "esther@email.com",
+      "phone": "+23409160748449",
+      "username": "Ayoade",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6c1a708591710ddb60c8a275de0bf438$be9dcd092a2fd974dadc34ddcd19d2546aa3494c68633c5d8839bb6d2536a3cd0df30cdb98f3f5a41db1ad25dc5feef6b1f2e5fb2f8eb9a8c67adf071efa8f25",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797627783759_ba20c3e570ab605f",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T21:03:03.759Z",
+      "activatedAt": "2026-12-18T21:04:42.998Z"
     }
   ]
 }

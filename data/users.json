@@ -3639,6 +3639,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T21:27:42.676Z",
       "activatedAt": "2026-12-18T21:29:18.148Z"
+    },
+    {
+      "id": "mt_user_1797631969081_e739f9c223ed",
+      "firstName": "blessing",
+      "lastName": "onyeka",
+      "fullName": "blessing onyeka",
+      "name": "blessing onyeka",
+      "email": "nkeirugloria0@gmail.com",
+      "phone": "+23408084148623",
+      "username": "mmasi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$15b5d919fd19065f3b9b37730740227e$bfda2995929aa59f3270d9ab5d40bf016e957a253950a72f0e7ebba9e7670c32ea28456fae79a4d1d8e18f7b6c4263c7bb102d3d3c428590c9f4269b4b7d837d",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797631815583_7d747c55d6aca1e7",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-18T22:10:15.583Z",
+      "activatedAt": "2026-12-18T22:12:49.081Z"
     }
   ]
 }

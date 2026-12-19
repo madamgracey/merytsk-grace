@@ -3679,6 +3679,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-18T23:26:13.352Z",
       "activatedAt": "2026-12-18T23:38:32.797Z"
+    },
+    {
+      "id": "mt_user_1797658510809_f67fc71b77b1",
+      "firstName": "Adamu",
+      "lastName": "Attahiru",
+      "fullName": "Adamu Attahiru",
+      "name": "Adamu Attahiru",
+      "email": "attahirufaruk315@gmail.com",
+      "phone": "+23407055664016",
+      "username": "og",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e4476ef9b2826b9e21d5732ef19c1f9f$b65e8a10db024a202b2664163f8ed717bc16fd65d7128b09daacd43843fbb3081831d1c6c0f5bf66d5787cd96067bd0c0926f1e87fc36d2407663c9f812d58e6",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797658372181_16092168db951dbc",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-19T05:32:52.181Z",
+      "activatedAt": "2026-12-19T05:35:10.809Z"
     }
   ]
 }

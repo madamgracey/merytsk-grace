@@ -2478,12 +2478,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "2449d35ddef59350bf0899bac1c81e8aac36c3024f7df1cf283f6ff16261560e",
       "activation": true,
       "createdAt": "2026-12-18T03:39:50.593Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T04:09:50.000Z"
+      "activationExpiresAt": "2026-12-18T04:09:50.000Z",
+      "supersededAt": "2026-12-19T02:49:36.395Z"
     },
     {
       "id": "mt_1797572361051_65f3de8f92ac609f",
@@ -3860,6 +3861,38 @@
       "createdAt": "2026-12-18T23:42:35.248Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-19T00:12:35.000Z"
+    },
+    {
+      "id": "mt_1797648576395_b808e3cf4fecc998",
+      "reference": "MVTPGC202612190349358917f56e",
+      "customerName": "Nwanyieze Chibuzor",
+      "firstName": "Nwanyieze",
+      "lastName": "Chibuzor",
+      "fullName": "Nwanyieze Chibuzor",
+      "name": "Nwanyieze Chibuzor",
+      "email": "ogechiglorychibuzor@gmail.com",
+      "phone": "+23408107507252",
+      "username": "jessy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e5fc69e3da71f0c63edfbaa3d61f53dd$0a222d857f7bacf2bc0996a6f73b4187cea0158e50decf8d779da8dfee33601b3dd5774c06fe7df325e8eb77cc58a8eeadc98aca1991e7abab98e93811121e82",
+      "referredBy": "queen01",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0097311348",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "7148349a7f1b8e9fbaecf379f795239001fdbda76e387d3d803ca775dc01f3c7",
+      "activation": true,
+      "createdAt": "2026-12-19T02:49:36.395Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T03:19:36.000Z"
     }
   ]
 }

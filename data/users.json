@@ -3799,6 +3799,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-19T20:22:27.752Z",
       "activatedAt": "2026-12-19T20:28:04.053Z"
+    },
+    {
+      "id": "mt_user_1797713218273_d62aa0f4c3df",
+      "firstName": "Anthony",
+      "lastName": "Glory",
+      "fullName": "Anthony Glory",
+      "name": "Anthony Glory",
+      "email": "90smicheal@gmail.com",
+      "phone": "+23408056465575",
+      "username": "Estupenda",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$475c598bec4ebdd9cdf18dd309aa7835$b4034aa310c8eb493563a5f4d94606842375e4e181f39f33ee56301dbc1c199711bbdebed43100cc068d603c649a7a65aba42e64e95713fc4894d6dbefc72681",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797713138578_766b0123161ee736",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-19T20:45:38.578Z",
+      "activatedAt": "2026-12-19T20:46:58.273Z"
     }
   ]
 }

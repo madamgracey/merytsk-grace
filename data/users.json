@@ -3779,6 +3779,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-19T16:28:45.530Z",
       "activatedAt": "2026-12-19T16:29:48.537Z"
+    },
+    {
+      "id": "mt_user_1797712084053_1dba81fdaa9d",
+      "firstName": "Oluwatomisin",
+      "lastName": "Niike",
+      "fullName": "Oluwatomisin Niike",
+      "name": "Oluwatomisin Niike",
+      "email": "babatundeidowu914@gmail.com",
+      "phone": "+23408060242807",
+      "username": "Oluwatomis",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a018aa8c2e6c9206a179d3ad02aa037c$1d4968f2b5d1202e1a8fcc3313f41c960cd702c7f91422acc2bfd371b7e04f5ee7ef408bd854f198cb50ea7f0e580e1d7426eb95c4285c4b3605d3f2cc1eb2bf",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797711747752_81a544079e2331de",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-19T20:22:27.752Z",
+      "activatedAt": "2026-12-19T20:28:04.053Z"
     }
   ]
 }

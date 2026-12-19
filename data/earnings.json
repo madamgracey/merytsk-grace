@@ -13431,10 +13431,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-19T00:09:10.483Z"
+        },
+        {
+          "id": "earn_recommendation_1797638978646_v5gytoczfc",
+          "reference": "recommendation_2026-12-19_2026-12-18-product-143-125",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-19T00:09:39.673Z"
         }
       ],
-      "total": 7390,
-      "updatedAt": "2026-12-19T00:09:10.483Z"
+      "total": 8440,
+      "updatedAt": "2026-12-19T00:09:39.673Z"
     }
   }
 }

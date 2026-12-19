@@ -3719,6 +3719,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-19T13:31:44.499Z",
       "activatedAt": "2026-12-19T13:32:39.555Z"
+    },
+    {
+      "id": "mt_user_1797691527717_e6eaad62554c",
+      "firstName": "Oluchukwu",
+      "lastName": "Osademe",
+      "fullName": "Oluchukwu Osademe",
+      "name": "Oluchukwu Osademe",
+      "email": "roseosademe4@gmail.com",
+      "phone": "+23408142256759",
+      "username": "Rosemary12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f1c8ff68a4907493c5a9fe670277714e$d2f26aed2212129098d1cf193b050361f1dd8b227c05a0655e14e84e4757cb924992ecf7ce810d83c39b769a33f0914e200d254d27a8315a3f5bc80597dea620",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797691376051_a3bc2b4d8ba9582e",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-19T14:42:56.051Z",
+      "activatedAt": "2026-12-19T14:45:27.717Z"
     }
   ]
 }

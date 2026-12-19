@@ -4226,12 +4226,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "362e89c0bf6fd979b2777924e49ef0c478502179956aab4fdec14d07676aca48",
       "activation": true,
       "createdAt": "2026-12-19T13:45:48.378Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-19T14:15:48.000Z"
+      "activationExpiresAt": "2026-12-19T14:15:48.000Z",
+      "supersededAt": "2026-12-19T14:45:23.398Z"
     },
     {
       "id": "mt_1797688060190_24c5a33faabb01ab",
@@ -4431,6 +4432,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 2050000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797691523398_dc389d019d287b59",
+      "reference": "MVTPGC202612191545222e4297eb",
+      "customerName": "Oluwatomisin Niike",
+      "firstName": "Oluwatomisin",
+      "lastName": "Niike",
+      "fullName": "Oluwatomisin Niike",
+      "name": "Oluwatomisin Niike",
+      "email": "oluwatomisinroheemat@gmail.com",
+      "phone": "+23409069494531",
+      "username": "Niike",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c19742fe812aeeb096cab0a927de499f$d87a4fda3c5346bb45218065936f59f6884001ba13fab793be03cdfd0a247f678e40a33f02897f38b6808c58791de2ddc65ff635e51b06240d86bd15ecfbf0d7",
+      "referredBy": "queen01",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "2394747077",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "73384328d45298be31a3ed6e5bef28b336dd59fcad106c0437578c6c5c5b16d1",
+      "activation": true,
+      "createdAt": "2026-12-19T14:45:23.398Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T15:15:23.000Z"
     }
   ]
 }

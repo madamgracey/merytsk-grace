@@ -4322,12 +4322,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "9447e19ed86e5d512414c2e1663736a1b49c29c7ccf9a31b7b23af74feb9346c",
       "activation": true,
       "createdAt": "2026-12-19T14:07:52.618Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-19T14:37:52.000Z"
+      "activationExpiresAt": "2026-12-19T14:37:52.000Z",
+      "supersededAt": "2026-12-19T14:42:43.298Z"
     },
     {
       "id": "mt_1797690747452_6c3b453454c06587",
@@ -4360,6 +4361,38 @@
       "createdAt": "2026-12-19T14:32:27.452Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-19T15:02:27.000Z"
+    },
+    {
+      "id": "mt_1797691363298_22e6afcaff750b1b",
+      "reference": "MVTPGC20261219154242c20a67dc",
+      "customerName": "Talent Brave",
+      "firstName": "Talent",
+      "lastName": "Brave",
+      "fullName": "Talent Brave",
+      "name": "Talent Brave",
+      "email": "js4262943@gmail.com",
+      "phone": "+23409032203000",
+      "username": "talentb610",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9595b54b8ce168c9f8665f4e22a666b8$b60a5ff1f0ac2779e0d08cc1daef2a3fa6e6710411e11ba2826e48c0e1c20c6d40802d22acdffde3927c30cc5081c8ddb63dfc1622e3e85297d5f6871e30f548",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0495933270",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "366d0e1321af172a73a78fe0922bcdd941261792c0a28d36f6b25878a1acf79a",
+      "activation": true,
+      "createdAt": "2026-12-19T14:42:43.298Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T15:12:43.000Z"
     }
   ]
 }

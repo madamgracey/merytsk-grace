@@ -14823,10 +14823,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-19T21:03:35.190Z"
+        },
+        {
+          "id": "earn_upload_1797714245614_mjcfatopwn",
+          "reference": "upload_2026-12-19_4",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T21:04:06.020Z"
         }
       ],
-      "total": 7470,
-      "updatedAt": "2026-12-19T21:03:35.190Z"
+      "total": 8560,
+      "updatedAt": "2026-12-19T21:04:06.020Z"
     }
   }
 }

@@ -2382,12 +2382,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "62b12a63493a3678a9444ab1da8a6665854c020935e1fc5517efabea9668e252",
       "activation": true,
       "createdAt": "2026-12-18T01:50:16.789Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T02:20:16.000Z"
+      "activationExpiresAt": "2026-12-18T02:20:16.000Z",
+      "supersededAt": "2026-12-19T13:47:40.190Z"
     },
     {
       "id": "mt_1797559981445_9ebfd12995441696",
@@ -4230,6 +4231,38 @@
       "createdAt": "2026-12-19T13:45:48.378Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-19T14:15:48.000Z"
+    },
+    {
+      "id": "mt_1797688060190_24c5a33faabb01ab",
+      "reference": "MVTPGC20261219144739c1c78033",
+      "customerName": "ADENIJI SEYI",
+      "firstName": "ADENIJI",
+      "lastName": "SEYI",
+      "fullName": "ADENIJI SEYI",
+      "name": "ADENIJI SEYI",
+      "email": "tayosunday356@gmail.com",
+      "phone": "+23408058142344",
+      "username": "tayosunday",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9279d3a7d98723a92d1df1a907105d6e$74c61eeffd9c9214b786ef82be416f0b1898007dcbc70a111885d0072f3e69310680afe0ee18af8d005112f2c0bc03566ab314c12571f81ef2591be6b0003345",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "3849018892",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "432f5c1b00950c9afcc7d3b4b4f020b6602b21838b893bfc0d49a9d251676691",
+      "activation": true,
+      "createdAt": "2026-12-19T13:47:40.190Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T14:17:40.000Z"
     }
   ]
 }

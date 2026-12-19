@@ -3759,6 +3759,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-19T16:10:11.415Z",
       "activatedAt": "2026-12-19T16:13:41.699Z"
+    },
+    {
+      "id": "mt_user_1797697788537_d3c35711619d",
+      "firstName": "Raphael",
+      "lastName": "Joel",
+      "fullName": "Raphael Joel",
+      "name": "Raphael Joel",
+      "email": "raphaeljoel462@gmail.com",
+      "phone": "+23408032716180",
+      "username": "Raphael20",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c986032ba9fc7c4cdaa0cadb97145382$dde8088524cf16ee01cd094cd7ecb212d820ff48dc643f18e25bc816b5dfb2ce159fa5776c7da6f2595a91ee73ef38460f5bea01989c0f6c8386bef425bf3966",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797697725530_7daf69946ec9129b",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-19T16:28:45.530Z",
+      "activatedAt": "2026-12-19T16:29:48.537Z"
     }
   ]
 }

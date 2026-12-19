@@ -12143,10 +12143,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-19T04:38:30.695Z"
+        },
+        {
+          "id": "earn_upload_1797655134133_wdb930zisk",
+          "reference": "upload_2026-12-19_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T04:38:55.350Z"
         }
       ],
-      "total": 30970,
-      "updatedAt": "2026-12-19T04:38:30.695Z"
+      "total": 32060,
+      "updatedAt": "2026-12-19T04:38:55.350Z"
     },
     "mt_user_1797526174809_72dd90c97f42": {
       "transactions": [

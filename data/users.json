@@ -3819,6 +3819,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-19T20:45:38.578Z",
       "activatedAt": "2026-12-19T20:46:58.273Z"
+    },
+    {
+      "id": "mt_user_1797714146837_ebb5ec9e279e",
+      "firstName": "chizitere",
+      "lastName": "opara",
+      "fullName": "chizitere opara",
+      "name": "chizitere opara",
+      "email": "chizitereopara73@gmail.com",
+      "phone": "+23407082027351",
+      "username": "chizzy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$64d4551c4562108a0ce981691e822ceb$545a1c81f519768e39f27cd49d36d97e02a122fef1e26391644dce1f58b4ddb6e142cf2be4292bd079d891f433b482b237917de351609bbaf1b08c9639f5d2f0",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797713969084_1090df5423926c41",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-19T20:59:29.084Z",
+      "activatedAt": "2026-12-19T21:02:26.837Z"
     }
   ]
 }

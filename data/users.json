@@ -3839,6 +3839,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-19T20:59:29.084Z",
       "activatedAt": "2026-12-19T21:02:26.837Z"
+    },
+    {
+      "id": "mt_user_1797729746752_999bd20666b0",
+      "firstName": "Ahmad Tijjani",
+      "lastName": "Abdullahi",
+      "fullName": "Ahmad Tijjani Abdullahi",
+      "name": "Ahmad Tijjani Abdullahi",
+      "email": "digitalsteejay2@gmail.com",
+      "phone": "+23408076167435",
+      "username": "Teejay22",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$64a58f08c1000dab857594fcd2c37b1c$64d1fc9e4a0c08d61f1598ca24ff005e8a2c826581ae8c2da20a7a52b1e9cc643c093ed5efcb4a068140f4c20c419ade7f365864d3a0d2307a8cc48edf6d8281",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797729641671_3c8dcc19c6c5152d",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-20T01:20:41.671Z",
+      "activatedAt": "2026-12-20T01:22:26.752Z"
     }
   ]
 }

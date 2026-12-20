@@ -3919,6 +3919,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-20T16:04:49.362Z",
       "activatedAt": "2026-12-20T16:07:27.768Z"
+    },
+    {
+      "id": "mt_user_1797791247012_aac5c682b1d9",
+      "firstName": "Meduoye",
+      "lastName": "Blessing",
+      "fullName": "Meduoye Blessing",
+      "name": "Meduoye Blessing",
+      "email": "meduoyeblessing121@gmail.com",
+      "phone": "+23408059338989",
+      "username": "tejumola",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$54477e41c4ad6b3ead9425310402204c$902b8f79d1786c54a250a1ba8f57003ca98eab314f02bd0757d43f794a76593a62b30b167b29eb9a3723a2ff47cc7e57204c029f907b15413c8ef6b791b6fa8a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797790918728_2a642b7f241fa8d0",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-20T18:21:58.728Z",
+      "activatedAt": "2026-12-20T18:27:27.012Z"
     }
   ]
 }

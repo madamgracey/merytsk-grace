@@ -12865,56 +12865,16 @@
           "createdAt": "2026-12-20T05:41:22.408Z"
         },
         {
-          "id": "earn_upload_1797745294424_q33jqygi1y",
-          "reference": "upload_2026-12-20_3",
-          "title": "Upload & Earn",
-          "type": "upload",
-          "amount": 1090,
-          "createdAt": "2026-12-20T05:41:35.630Z"
-        },
-        {
-          "id": "earn_upload_1797745307330_fhmq3jcvil",
-          "reference": "upload_2026-12-20_4",
-          "title": "Upload & Earn",
-          "type": "upload",
-          "amount": 1090,
-          "createdAt": "2026-12-20T05:41:48.336Z"
-        },
-        {
-          "id": "earn_upload_1797745324382_zt69dkoz1t",
-          "reference": "upload_2026-12-20_5",
-          "title": "Upload & Earn",
-          "type": "upload",
-          "amount": 1090,
-          "createdAt": "2026-12-20T05:42:05.375Z"
-        },
-        {
-          "id": "earn_upload_1797745340090_lo7gsbmx4z",
-          "reference": "upload_2026-12-20_6",
-          "title": "Upload & Earn",
-          "type": "upload",
-          "amount": 1090,
-          "createdAt": "2026-12-20T05:42:21.095Z"
-        },
-        {
-          "id": "earn_recommendation_1797745380285_d2prp556pc",
-          "reference": "recommendation_2026-12-20_2026-12-20-product-167-7",
+          "id": "earn_recommendation_1797745403072_2xlnmu4qoc",
+          "reference": "recommendation_2026-12-20_2026-12-20-product-57-118",
           "title": "Which product would you choose?",
           "type": "recommendation",
           "amount": 1050,
-          "createdAt": "2026-12-20T05:43:01.297Z"
-        },
-        {
-          "id": "earn_recommendation_1797745392225_ug4y9jekqp",
-          "reference": "recommendation_2026-12-20_2026-12-20-product-162-149",
-          "title": "Which product would you choose?",
-          "type": "recommendation",
-          "amount": 1050,
-          "createdAt": "2026-12-20T05:43:13.305Z"
+          "createdAt": "2026-12-20T05:43:24.080Z"
         }
       ],
-      "total": 53460,
-      "updatedAt": "2026-12-20T05:43:13.305Z"
+      "total": 48050,
+      "updatedAt": "2026-12-20T05:43:24.080Z"
     },
     "mt_user_1797526174809_72dd90c97f42": {
       "transactions": [

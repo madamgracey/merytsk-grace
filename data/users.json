@@ -3859,6 +3859,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-20T01:20:41.671Z",
       "activatedAt": "2026-12-20T01:22:26.752Z"
+    },
+    {
+      "id": "mt_user_1797736182212_22f6e1a87d79",
+      "firstName": "Longlife",
+      "lastName": "Eomoitugha",
+      "fullName": "Longlife Eomoitugha",
+      "name": "Longlife Eomoitugha",
+      "email": "leomoitugha@gmail.com",
+      "phone": "+23409131480568",
+      "username": "longlife",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a705c9b80b5b8f4d2a045bfad8e404fb$faa1c506c22eefb5af95b4342ac4ebda2642ad8692fb52a9c93a98cc84ea07080fbdf3da7fafca8c134357395294265070550b963fd30fd18ed94bf84e92ec54",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797735865196_06310bfa62eb67b7",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-20T03:04:25.196Z",
+      "activatedAt": "2026-12-20T03:09:42.212Z"
     }
   ]
 }

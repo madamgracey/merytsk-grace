@@ -12865,40 +12865,64 @@
           "createdAt": "2026-12-20T05:41:22.408Z"
         },
         {
-          "id": "earn_recommendation_1797745403072_2xlnmu4qoc",
-          "reference": "recommendation_2026-12-20_2026-12-20-product-57-118",
-          "title": "Which product would you choose?",
-          "type": "recommendation",
-          "amount": 1050,
-          "createdAt": "2026-12-20T05:43:24.080Z"
+          "id": "earn_upload_1797745294424_q33jqygi1y",
+          "reference": "upload_2026-12-20_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-20T05:41:35.630Z"
         },
         {
-          "id": "earn_recommendation_1797745412639_asq7n7s4vm",
-          "reference": "recommendation_2026-12-20_2026-12-20-product-112-32",
-          "title": "Which product would you choose?",
-          "type": "recommendation",
-          "amount": 1050,
-          "createdAt": "2026-12-20T05:43:33.622Z"
+          "id": "earn_upload_1797745307330_fhmq3jcvil",
+          "reference": "upload_2026-12-20_4",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-20T05:41:48.336Z"
         },
         {
-          "id": "earn_recommendation_1797745421689_crsmpwtxnz",
-          "reference": "recommendation_2026-12-20_2026-12-20-product-46-81",
-          "title": "Which product would you choose?",
-          "type": "recommendation",
-          "amount": 1050,
-          "createdAt": "2026-12-20T05:43:42.692Z"
+          "id": "earn_upload_1797745324382_zt69dkoz1t",
+          "reference": "upload_2026-12-20_5",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-20T05:42:05.375Z"
         },
         {
-          "id": "earn_recommendation_1797745435156_yiq78ca9an",
-          "reference": "recommendation_2026-12-20_2026-12-20-product-182-79",
+          "id": "earn_upload_1797745340090_lo7gsbmx4z",
+          "reference": "upload_2026-12-20_6",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-20T05:42:21.095Z"
+        },
+        {
+          "id": "earn_recommendation_1797745380285_d2prp556pc",
+          "reference": "recommendation_2026-12-20_2026-12-20-product-167-7",
           "title": "Which product would you choose?",
           "type": "recommendation",
           "amount": 1050,
-          "createdAt": "2026-12-20T05:43:56.255Z"
+          "createdAt": "2026-12-20T05:43:01.297Z"
+        },
+        {
+          "id": "earn_recommendation_1797745392225_ug4y9jekqp",
+          "reference": "recommendation_2026-12-20_2026-12-20-product-162-149",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-20T05:43:13.305Z"
+        },
+        {
+          "id": "earn_recommendation_1797745449604_q9hxkfp3rx",
+          "reference": "recommendation_2026-12-20_2026-12-20-product-163-78",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-20T05:44:10.774Z"
         }
       ],
-      "total": 51200,
-      "updatedAt": "2026-12-20T05:43:56.255Z"
+      "total": 54510,
+      "updatedAt": "2026-12-20T05:44:10.774Z"
     },
     "mt_user_1797526174809_72dd90c97f42": {
       "transactions": [

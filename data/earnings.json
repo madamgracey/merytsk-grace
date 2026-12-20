@@ -12919,10 +12919,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-20T05:44:10.774Z"
+        },
+        {
+          "id": "earn_recommendation_1797745454640_9pn1ipkq1a",
+          "reference": "recommendation_2026-12-20_2026-12-20-product-189-116",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-20T05:44:15.610Z"
         }
       ],
-      "total": 54510,
-      "updatedAt": "2026-12-20T05:44:10.774Z"
+      "total": 55560,
+      "updatedAt": "2026-12-20T05:44:15.610Z"
     },
     "mt_user_1797526174809_72dd90c97f42": {
       "transactions": [
@@ -15215,18 +15223,10 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-20T05:44:12.308Z"
-        },
-        {
-          "id": "earn_upload_1797745438110_55mcz3kxcb",
-          "reference": "upload_2026-12-20_1",
-          "title": "Upload & Earn",
-          "type": "upload",
-          "amount": 1090,
-          "createdAt": "2026-12-20T05:44:14.331Z"
         }
       ],
-      "total": 2140,
-      "updatedAt": "2026-12-20T05:44:14.331Z"
+      "total": 1050,
+      "updatedAt": "2026-12-20T05:44:12.308Z"
     }
   }
 }

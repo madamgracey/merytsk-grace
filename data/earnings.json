@@ -14707,10 +14707,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-20T17:07:48.238Z"
+        },
+        {
+          "id": "earn_recommendation_1797786481003_57lexaluxp",
+          "reference": "recommendation_2026-12-20_2026-12-20-product-167-7",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-20T17:08:02.656Z"
         }
       ],
-      "total": 8640,
-      "updatedAt": "2026-12-20T17:07:48.238Z"
+      "total": 9690,
+      "updatedAt": "2026-12-20T17:08:02.656Z"
     },
     "mt_user_1797631969081_e739f9c223ed": {
       "transactions": [

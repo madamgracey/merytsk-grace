@@ -3899,6 +3899,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-20T05:39:44.222Z",
       "activatedAt": "2026-12-20T05:41:39.412Z"
+    },
+    {
+      "id": "mt_user_1797782847768_9de33232631c",
+      "firstName": "Okome",
+      "lastName": "Peace",
+      "fullName": "Okome Peace",
+      "name": "Okome Peace",
+      "email": "okomepeace@gmail.com",
+      "phone": "+23409158651917",
+      "username": "peaceful",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$25f82baacb67ce6d4f76853deac43712$b3e9c77059bf3eeea65acc2ec64f44b013f6c6bf461bd07bfe7ce17454774683f6d7b587c5a57074c2605c4c3fc9762e83771a31b2810c892abd1a65cd622766",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797782689362_74d251dd79c8fcb5",
+      "referredBy": "netife",
+      "createdAt": "2026-12-20T16:04:49.362Z",
+      "activatedAt": "2026-12-20T16:07:27.768Z"
     }
   ]
 }

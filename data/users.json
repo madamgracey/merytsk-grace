@@ -3939,6 +3939,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-20T18:21:58.728Z",
       "activatedAt": "2026-12-20T18:27:27.012Z"
+    },
+    {
+      "id": "mt_user_1797868362648_6312328cc35a",
+      "firstName": "Ayomide",
+      "lastName": "Ade",
+      "fullName": "Ayomide Ade",
+      "name": "Ayomide Ade",
+      "email": "muibiafisi7@gmail.com",
+      "phone": "+23409013967991",
+      "username": "Dayotope",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$57ca3517d3ca3cf72957a94a7b211e98$cc24869ad4ee89bd5b7e456b52872c11aaaeddeed99da1cee0ce04dfd2173a8cfa77c188e5c96cdd0a0175406da53d0096cfb97567cb2e72764b0cb445fc75b5",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797868210396_cbd2f48e0c8071af",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-21T15:50:10.396Z",
+      "activatedAt": "2026-12-21T15:52:42.648Z"
     }
   ]
 }

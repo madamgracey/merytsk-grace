@@ -3959,6 +3959,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-21T15:50:10.396Z",
       "activatedAt": "2026-12-21T15:52:42.648Z"
+    },
+    {
+      "id": "mt_user_1797879426491_eb08dc68e254",
+      "firstName": "Eniola",
+      "lastName": "Busayo",
+      "fullName": "Eniola Busayo",
+      "name": "Eniola Busayo",
+      "email": "adekoyaazeezat31@gmail.com",
+      "phone": "+23408105628726",
+      "username": "Azeezat",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$46daa4c94b0634685bb7db4b40c3e327$de0432bdad4b1df14506ae0fd7872e6f2bc41fc37b8d1e1ad75e555820e2cb03a64906f32e9dc3ea85528a75216d4d8d4332c92a068e2f6187b42340ea657612",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797879090083_d2c304db64171542",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-21T18:51:30.083Z",
+      "activatedAt": "2026-12-21T18:57:06.491Z"
     }
   ]
 }

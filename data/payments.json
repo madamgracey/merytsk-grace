@@ -5144,12 +5144,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "d10b703e38023c4179b49b984334e4334fe1c4338ffa707aa057b5cd7f25164a",
       "activation": true,
       "createdAt": "2026-12-20T08:12:05.460Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-20T08:42:05.000Z"
+      "activationExpiresAt": "2026-12-20T08:42:05.000Z",
+      "supersededAt": "2026-12-21T14:10:26.352Z"
     },
     {
       "id": "mt_1797762001313_5e734520af5df36b",
@@ -5610,6 +5611,38 @@
       "createdAt": "2026-12-21T12:00:44.390Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-21T12:30:44.000Z"
+    },
+    {
+      "id": "mt_1797862226352_6c03f542a95cae96",
+      "reference": "MVTPGC20261221151025485e3083",
+      "customerName": "Ayomide Ade",
+      "firstName": "Ayomide",
+      "lastName": "Ade",
+      "fullName": "Ayomide Ade",
+      "name": "Ayomide Ade",
+      "email": "muibiafisi7@gmail.com",
+      "phone": "+23409013967991",
+      "username": "Dayotope",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$388cb86a35738978c7f5830685f7bc7d$61569f7930ed7351c550216137c7b71847d8cfa46aa363c8bb9fe123b9e7ada749eefb631c20705df885f96d7f959f766673b72c03f92d769098be6b68a16a4b",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "3049070863",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "b179271fdf51d650b604ed15682c4c08539d0b918c07cbac3f183d5f6aa0956d",
+      "activation": true,
+      "createdAt": "2026-12-21T14:10:26.352Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-21T14:40:26.000Z"
     }
   ]
 }

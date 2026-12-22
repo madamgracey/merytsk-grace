@@ -3979,6 +3979,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-21T18:51:30.083Z",
       "activatedAt": "2026-12-21T18:57:06.491Z"
+    },
+    {
+      "id": "mt_user_1797938512338_6d9c8e7f2f45",
+      "firstName": "Affcetion",
+      "lastName": "Controllee",
+      "fullName": "Affcetion Controllee",
+      "name": "Affcetion Controllee",
+      "email": "freedomelijah08@gmail.com",
+      "phone": "+23407075867183",
+      "username": "talentb610",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$aa07ea1a63b1012744f6a4bf8f192ca1$195865642c5c598e581e07ef9e05f080785a490c144892e4fb979f6c9274290b7602e0b45201a6e7a76bfe57b1a4d85de40b7e8a745e6a343eb0fa38bd978f05",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797938355272_8d8872283aa68022",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-22T11:19:15.272Z",
+      "activatedAt": "2026-12-22T11:21:52.338Z"
     }
   ]
 }

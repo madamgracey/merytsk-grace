@@ -5811,12 +5811,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "55a3c39fada4a791fd9c57382f7d00f4b3493cbb4851a7bd0a65764d970a4cf6",
       "activation": true,
       "createdAt": "2026-12-21T21:37:14.021Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-21T22:07:14.000Z"
+      "activationExpiresAt": "2026-12-21T22:07:14.000Z",
+      "supersededAt": "2026-12-22T08:34:04.953Z"
     },
     {
       "id": "mt_1797892258474_07bcc06ed5bfe255",
@@ -5913,6 +5914,38 @@
       "createdAt": "2026-12-22T07:23:23.528Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-22T07:53:23.000Z"
+    },
+    {
+      "id": "mt_1797928444953_4b6df774506b13fa",
+      "reference": "MVTPGC20261222093404010be3d8",
+      "customerName": "Davd Dey",
+      "firstName": "Davd",
+      "lastName": "Dey",
+      "fullName": "Davd Dey",
+      "name": "Davd Dey",
+      "email": "affectionthelegend8@gmail.com",
+      "phone": "+23409032203000",
+      "username": "talentb610",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$aae398fbb33550855f11581c59c47f8d$5959a6089c534601d8aa66237a29a80a72a7a2b2d6f38a6bb6e20120720ce1584100405c00f12a9b596156316eeb79c0b6b92e78e13af80c7fbd88f6e48aa1c7",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "3376821356",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "f5d69e99c7d4eef36834a8895adfa3d83c0f92ad87068aced3b22cf03197982a",
+      "activation": true,
+      "createdAt": "2026-12-22T08:34:04.953Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-22T09:04:04.000Z"
     }
   ]
 }

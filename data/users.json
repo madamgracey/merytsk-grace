@@ -4039,6 +4039,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-22T20:32:46.440Z",
       "activatedAt": "2026-12-22T20:41:14.908Z"
+    },
+    {
+      "id": "mt_user_1797976205589_adba711e96e8",
+      "firstName": "Chiagozie",
+      "lastName": "Paulinus",
+      "fullName": "Chiagozie Paulinus",
+      "name": "Chiagozie Paulinus",
+      "email": "chiagoziepaulinus007@gmail.com",
+      "phone": "+23408162285450",
+      "username": "mamimarz",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f5a9834d30a9eaee80e9358f59358b46$736699801ffe6667d4beee78add1aebefbb73a6813485d54ddb4fcf5a43bff1468bcc13e02c672de9f01e50060432746dba735b9d91f8bb5cc22d6492c5aed44",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797976133568_d15349504e8101f4",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-22T21:48:53.568Z",
+      "activatedAt": "2026-12-22T21:50:05.589Z"
     }
   ]
 }

@@ -6205,7 +6205,6 @@
       "username": "hazeezat",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$e6a1227a9c7a612b7b3ce691de321d35$3bf4ca06f0382341687894b00971648880126700af8140f094c246007f56b4e6931b641c925c2b74a6b6fc7606baf4ff53eaacc28bc3b2111280fb6d529b05fb",
       "referredBy": "netife",
       "packageId": "novice",
       "amount": 5500,
@@ -6217,11 +6216,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "6a7849d0027e97b340f2e46df117335c6d1b7fec4248eaa08b6c98d28996db8c",
       "activation": true,
       "createdAt": "2026-12-22T20:32:46.440Z",
-      "processedAt": null,
+      "processedAt": "2026-12-22T20:41:14.908Z",
       "activationExpiresAt": "2026-12-22T21:02:46.000Z"
     }
   ]

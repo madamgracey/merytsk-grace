@@ -9409,10 +9409,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-24T23:06:29.187Z"
+        },
+        {
+          "id": "earn_upload_1798148103695_tpapvb86sc",
+          "reference": "upload_2026-12-24_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-24T23:06:31.031Z"
         }
       ],
-      "total": 26810,
-      "updatedAt": "2026-12-24T23:06:29.187Z"
+      "total": 27900,
+      "updatedAt": "2026-12-24T23:06:31.031Z"
     },
     "mt_user_1797166738039_44a40778d82e": {
       "transactions": [

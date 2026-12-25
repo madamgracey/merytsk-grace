@@ -4059,6 +4059,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-22T21:48:53.568Z",
       "activatedAt": "2026-12-22T21:50:05.589Z"
+    },
+    {
+      "id": "mt_user_1798227523527_5f445319930f",
+      "firstName": "Gift",
+      "lastName": "Ijabor",
+      "fullName": "Gift Ijabor",
+      "name": "Gift Ijabor",
+      "email": "giftijabor@gmail.com",
+      "phone": "+23408163839487",
+      "username": "geefty",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f157412b1196f6009d3e07cbae7617a1$447ab553de99fbbf1339a5e7a97af2aa0a8c75440d5e8ef27b6f8371deff0722bd5262d5410661c2cb4ecadd47ee95877cc972f98a3fb2ef55e400d18c52a2dc",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798227255371_bfa2dd95cc76e99a",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-25T19:34:15.371Z",
+      "activatedAt": "2026-12-25T19:38:43.527Z"
     }
   ]
 }

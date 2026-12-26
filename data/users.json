@@ -4079,6 +4079,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-25T19:34:15.371Z",
       "activatedAt": "2026-12-25T19:38:43.527Z"
+    },
+    {
+      "id": "mt_user_1798281153177_b917a78ccd3e",
+      "firstName": "Okosun",
+      "lastName": "Divine",
+      "fullName": "Okosun Divine",
+      "name": "Okosun Divine",
+      "email": "okosundivine79@gmail.com",
+      "phone": "+23408058198184",
+      "username": "Divine2007",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6c4996d67c2e2b2107a88470d0586acf$d2e3e763f7ed9622c6caf7a3342fabb6e70bbdec549c844f489559d6a514b77bc393d03f4cfd16b60052e1266552fad3a789df7b5d5db406b11c24fe5b19fa98",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798281002393_763ffb3271131731",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-26T10:30:02.393Z",
+      "activatedAt": "2026-12-26T10:32:33.177Z"
     }
   ]
 }

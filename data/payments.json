@@ -4303,12 +4303,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "3c380cafd9e168e37c5ed4e2405f4417e2c4af26b5c8a0d5439bea9aa89afa8e",
       "activation": true,
       "createdAt": "2026-12-19T14:01:12.291Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-19T14:31:12.000Z"
+      "activationExpiresAt": "2026-12-19T14:31:12.000Z",
+      "supersededAt": "2026-12-26T20:28:39.177Z"
     },
     {
       "id": "mt_1797689272618_199ac0437a90b790",
@@ -7774,6 +7775,38 @@
       "createdAt": "2026-12-26T20:19:19.042Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T20:49:19.000Z"
+    },
+    {
+      "id": "mt_1798316919177_f5418ac1f8389af1",
+      "reference": "MVTPGC20261226212838db9b52c7",
+      "customerName": "Emaka Desmond",
+      "firstName": "Emaka",
+      "lastName": "Desmond",
+      "fullName": "Emaka Desmond",
+      "name": "Emaka Desmond",
+      "email": "emeka063@gmail.com",
+      "phone": "+23409133912851",
+      "username": "Emmydoller",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6195bae4635e8bea14c175693b6d006e$86047642c91579443cc1078c4584dd860787b16baf969b3b6d9b9cc1ad10da2fe4d658a0941e9c6653946e9a97326cb822df9cdb0cd3780b0472be099a39e851",
+      "referredBy": "queen01",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0102317819",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "7e84a0f3ab60bbbe0d72cd284441cb2a64427f3cc5b4e9226e2c624ea3d7bae5",
+      "activation": true,
+      "createdAt": "2026-12-26T20:28:39.177Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T20:58:39.000Z"
     }
   ]
 }

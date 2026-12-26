@@ -4099,6 +4099,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-26T10:30:02.393Z",
       "activatedAt": "2026-12-26T10:32:33.177Z"
+    },
+    {
+      "id": "mt_user_1798283341193_213285da0db0",
+      "firstName": "Victoria",
+      "lastName": "Eze",
+      "fullName": "Victoria Eze",
+      "name": "Victoria Eze",
+      "email": "adaezeeze593@gmail.com",
+      "phone": "+23408163092757",
+      "username": "Victoria",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6c8450b27037bde5230a8017494c6661$f926454fb64ac9d553bfaa08ef8a70673839ff2d6b47eaec7d6501b740220a488bfc25f4e0cf1cbb89470b2034c65ca99e9193fab8df68770231e3623a3187f3",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798282953404_692ccc6cb615b88d",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-26T11:02:33.404Z",
+      "activatedAt": "2026-12-26T11:09:01.193Z"
     }
   ]
 }

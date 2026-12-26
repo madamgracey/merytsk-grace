@@ -4119,6 +4119,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-26T11:02:33.404Z",
       "activatedAt": "2026-12-26T11:09:01.193Z"
+    },
+    {
+      "id": "mt_user_1798283862618_01afb4248f98",
+      "firstName": "Marcus",
+      "lastName": "Favour",
+      "fullName": "Marcus Favour",
+      "name": "Marcus Favour",
+      "email": "favourmarcus002@gmail.com",
+      "phone": "+23408084596348",
+      "username": "favour54",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a90a3d3583c2b52289e767c262acbf3a$0f0a8fa92307135895604e97382c23c5c6afe378ed25a7b3080dfc95c3468f2a6aa0030a9f2e70b15deb271b95b2f4e42b3b807d27ce4c7ce0273fafccad9f7c",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798283749836_a0e3707574798b3b",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-26T11:15:49.836Z",
+      "activatedAt": "2026-12-26T11:17:42.618Z"
     }
   ]
 }

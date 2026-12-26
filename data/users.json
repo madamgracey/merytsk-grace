@@ -4199,6 +4199,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-26T18:29:52.239Z",
       "activatedAt": "2026-12-26T18:32:14.363Z"
+    },
+    {
+      "id": "mt_user_1798314411418_f588fad4a29b",
+      "firstName": "Amarachukwu",
+      "lastName": "Peter",
+      "fullName": "Amarachukwu Peter",
+      "name": "Amarachukwu Peter",
+      "email": "amarachukwugrace11@gmail.com",
+      "phone": "+23407066036757",
+      "username": "Gracino",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4d254890c240a196c08f3f970c923ed3$5d10d8eb7c21b9ad60cc1d232ff9bf930ed73283793111046e943e50778d9c73825e3c90687f098ad26b3441587b82c6f694cebfe3669df5f209092927123276",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798313794231_233a9ccca04a9efa",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-26T19:36:34.231Z",
+      "activatedAt": "2026-12-26T19:46:51.418Z"
     }
   ]
 }

@@ -4159,6 +4159,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-26T11:26:25.311Z",
       "activatedAt": "2026-12-26T11:33:28.160Z"
+    },
+    {
+      "id": "mt_user_1798292387757_06b0e5bb38cc",
+      "firstName": "Princess",
+      "lastName": "Chidera",
+      "fullName": "Princess Chidera",
+      "name": "Princess Chidera",
+      "email": "princessenyinnaya14@gmail.com",
+      "phone": "+23408075340208",
+      "username": "Princess00",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4599df044a0622bec9189074702fc59e$db77a18165ee68d24b4d67d66fb4cd5ee61a8baeb2ca58c5d58862886e4bbb5ca62b0b9996b7d31321c88a120d476a4d2aef33501ec5fb3315b145cafbe66123",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798292263760_04cd6f726959ff03",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-26T13:37:43.760Z",
+      "activatedAt": "2026-12-26T13:39:47.757Z"
     }
   ]
 }

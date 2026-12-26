@@ -4219,6 +4219,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-26T19:36:34.231Z",
       "activatedAt": "2026-12-26T19:46:51.418Z"
+    },
+    {
+      "id": "mt_user_1798322171319_6e502c8318e5",
+      "firstName": "Progress",
+      "lastName": "Imamiteeny",
+      "fullName": "Progress Imamiteeny",
+      "name": "Progress Imamiteeny",
+      "email": "progressdiseph@gmail.com",
+      "phone": "+23409068904826",
+      "username": "Abigail",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$70f49adc83d37e99c785de9eb93554df$07398700a8d700f49c2ed6c5e3b6fece25e7c4c86c0b59f25952ce30682238449b4bcc67701fade4a3377d5a494cc7459e63b715fbabd99312825aa6e123d871",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798322084669_986d2b726018f2a3",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-26T21:54:44.669Z",
+      "activatedAt": "2026-12-26T21:56:11.319Z"
     }
   ]
 }

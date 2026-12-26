@@ -430,8 +430,9 @@
       "bank": "Fidelity Bank",
       "accountNumber": "6180058711",
       "accountName": "Yvonne Orire Idahosa",
-      "status": "Pending",
-      "createdAt": "2026-12-19T08:52:37.862Z"
+      "status": "Rejected",
+      "createdAt": "2026-12-19T08:52:37.862Z",
+      "processedAt": "2026-12-26T17:30:53.237Z"
     }
   ]
 }

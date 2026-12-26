@@ -4179,6 +4179,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-26T13:37:43.760Z",
       "activatedAt": "2026-12-26T13:39:47.757Z"
+    },
+    {
+      "id": "mt_user_1798309934363_4d16c73ffc50",
+      "firstName": "Vera",
+      "lastName": "Emmanuel",
+      "fullName": "Vera Emmanuel",
+      "name": "Vera Emmanuel",
+      "email": "veraemmanuel2003@gmail.com",
+      "phone": "+23408080102498",
+      "username": "vera23",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$71f760b516496b3701997136bc572785$a3e741701fff00859f7ba27fd7408c1767c5b05b174f436c91906f32c44d90617802a6c52102d6e96c80482493f20eb815e2b37d050e5aa0368b6552e2a9c5e9",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798309792239_1737466f8d868633",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-26T18:29:52.239Z",
+      "activatedAt": "2026-12-26T18:32:14.363Z"
     }
   ]
 }

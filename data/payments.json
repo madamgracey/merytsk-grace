@@ -4638,12 +4638,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "5af29ef2b56ca5879edecb9746121000265907eaa01b7bd2174c56674ec157f4",
       "activation": true,
       "createdAt": "2026-12-19T16:21:24.671Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-19T16:51:24.000Z"
+      "activationExpiresAt": "2026-12-19T16:51:24.000Z",
+      "supersededAt": "2026-12-26T20:36:15.007Z"
     },
     {
       "id": "mt_1797697725530_7daf69946ec9129b",
@@ -7807,6 +7808,38 @@
       "createdAt": "2026-12-26T20:28:39.177Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T20:58:39.000Z"
+    },
+    {
+      "id": "mt_1798317375007_41bf469893e33eb1",
+      "reference": "MVTPGC20261226213613a191e15b",
+      "customerName": "Pretty Isabella",
+      "firstName": "Pretty",
+      "lastName": "Isabella",
+      "fullName": "Pretty Isabella",
+      "name": "Pretty Isabella",
+      "email": "ugochiwuaoso@gmail.com",
+      "phone": "+23408039191871",
+      "username": "pretty23",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$df321f9f6773bb8b7a9642959172310a$28f8285da1876482a2e5469783382bf4b3611225a37be3a90bbf85b47f43599a99d4b6d93de7c0e4915d0f7956dec9462c8fc96d3a10d8c895c612147caf5e4a",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "1584862404",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "470964dce24be67986f55f822912c8e0060d9f2ecbf96c908e2f55f74570a927",
+      "activation": true,
+      "createdAt": "2026-12-26T20:36:15.007Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T21:06:14.000Z"
     }
   ]
 }

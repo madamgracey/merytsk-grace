@@ -416,8 +416,9 @@
       "bank": "Moniepoint Microfinance Bank",
       "accountNumber": "5118361165",
       "accountName": "Yvonne Idahosa",
-      "status": "Pending",
-      "createdAt": "2026-12-17T17:13:26.620Z"
+      "status": "Rejected",
+      "createdAt": "2026-12-17T17:13:26.620Z",
+      "processedAt": "2026-12-26T17:30:49.585Z"
     },
     {
       "id": "MTP_1797670357862_f4a659f9",

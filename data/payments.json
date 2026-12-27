@@ -7121,12 +7121,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "04a765ec1901a193df8237b26d475022db8b4a6604cb180192641f39a4ba94b4",
       "activation": true,
       "createdAt": "2026-12-26T17:55:53.081Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T18:25:53.000Z"
+      "activationExpiresAt": "2026-12-26T18:25:53.000Z",
+      "supersededAt": "2026-12-27T03:14:14.182Z"
     },
     {
       "id": "mt_1798307849123_e373beb1f7eff1ed",
@@ -8102,6 +8103,38 @@
       "createdAt": "2026-12-26T23:09:57.348Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T23:39:57.000Z"
+    },
+    {
+      "id": "mt_1798341254181_ddc909b32f65dd41",
+      "reference": "MVTPGC202612270414133a619411",
+      "customerName": "Esther Sunday",
+      "firstName": "Esther",
+      "lastName": "Sunday",
+      "fullName": "Esther Sunday",
+      "name": "Esther Sunday",
+      "email": "sundayestherjanadasunday@gmail.com.com",
+      "phone": "+23408059906209",
+      "username": "Esther",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f8eb4f7535b9075fb0ca6b015f7a720b$97d7319b1ee6a4dcccf2921c5634156fff6f2dcd52b829c02b8c5187a502ac92e00bc22e35c757eca6fa841e2cd4bea0f950f14427e768a1f2006f13190f54c8",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0643711345",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "8eb1475b7e4a34aee5f80defb1767dbc5e3e313fe8e29a4e789ea75699b6500a",
+      "activation": true,
+      "createdAt": "2026-12-27T03:14:14.182Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-27T03:44:14.000Z"
     }
   ]
 }

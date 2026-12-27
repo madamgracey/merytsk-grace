@@ -4259,6 +4259,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-27T09:23:52.962Z",
       "activatedAt": "2026-12-27T09:26:29.216Z"
+    },
+    {
+      "id": "mt_user_1798367502359_4cf721db3eca",
+      "firstName": "Kevin",
+      "lastName": "MD",
+      "fullName": "Kevin MD",
+      "name": "Kevin MD",
+      "email": "kevinmdbestgiml@gmail.com",
+      "phone": "+23409163627247",
+      "username": "Izuchmd502",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a93a28b41745e333a0b05a728ecc3cb5$9eaa2892427cbf0fcd3e1c7150d2c7639880ebeab4812c145179bcce9a330e9ffcabeb58c249c2e1e33b75490c982d419fdc16dbe4b5544dfbfba0b7c1db34f7",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798367361832_90a330ae10b5d140",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-27T10:29:21.832Z",
+      "activatedAt": "2026-12-27T10:31:42.359Z"
     }
   ]
 }

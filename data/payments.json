@@ -8760,12 +8760,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "5eb39de61463cdf693a55577b5975fbdb64e636146ee7aa0b96ae1b820dd7642",
       "activation": true,
       "createdAt": "2026-12-27T19:42:34.565Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-27T20:12:34.000Z"
+      "activationExpiresAt": "2026-12-27T20:12:34.000Z",
+      "supersededAt": "2026-12-27T20:47:26.298Z"
     },
     {
       "id": "mt_1798404096856_41dc2bd8c93ea387",
@@ -8798,6 +8799,38 @@
       "createdAt": "2026-12-27T20:41:36.856Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-27T21:11:36.000Z"
+    },
+    {
+      "id": "mt_1798404446298_179c71df86e07313",
+      "reference": "MVTPGC20261227214725daadb8aa",
+      "customerName": "Fiyin Fay",
+      "firstName": "Fiyin",
+      "lastName": "Fay",
+      "fullName": "Fiyin Fay",
+      "name": "Fiyin Fay",
+      "email": "edwardfiyinfoluwa@gmail.com",
+      "phone": "+23408055472485",
+      "username": "Fiyin16",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e32757ca9c6d579029cccd21f6cb20c2$ae06841661d0509d7d72740d76cc4bac57df647fec5cd5c8cfec94e679fc68426dbaa16dd94a9fc9ac791af015965f2f518bf0ac27405cb46e06deea6c433d88",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0616864052",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "1c4d155da42c5fc98e70bcdcc771ce9551ca12ce7d44914c5674c7bea216fe1b",
+      "activation": true,
+      "createdAt": "2026-12-27T20:47:26.298Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-27T21:17:26.000Z"
     }
   ]
 }

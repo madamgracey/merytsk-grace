@@ -4279,6 +4279,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-27T10:29:21.832Z",
       "activatedAt": "2026-12-27T10:31:42.359Z"
+    },
+    {
+      "id": "mt_user_1798369839805_6940c7a74742",
+      "firstName": "Peace",
+      "lastName": "Woka",
+      "fullName": "Peace Woka",
+      "name": "Peace Woka",
+      "email": "peacewoka146@gmail.com",
+      "phone": "+23408023423675",
+      "username": "Peacewoka",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9678aca455295b3ea9fc0bd5d28e1922$0304ffcb0008d4641aa7f07acf515021c12c35cf17655cd46bf41921566020228928d262339353970b1ecc76bafbf4b9d4728eaad5fe47f72cc6d44777ab4831",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798369505855_715400a491548d48",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-27T11:05:05.855Z",
+      "activatedAt": "2026-12-27T11:10:39.805Z"
     }
   ]
 }

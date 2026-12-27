@@ -4299,6 +4299,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-27T11:05:05.855Z",
       "activatedAt": "2026-12-27T11:10:39.805Z"
+    },
+    {
+      "id": "mt_user_1798392689879_26859b39663d",
+      "firstName": "Praise",
+      "lastName": "God",
+      "fullName": "Praise God",
+      "name": "Praise God",
+      "email": "praizy53@gmail.com",
+      "phone": "+23408054456887",
+      "username": "praizy53",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7fbd268ea1b2dbbca0a354d305de3737$024d6e1f5d62ced587d3bf66f6cd0dac4a07f2458b3c50eefa4c4a76cb9bb8f337f709aa254f3232eedefed3fd5e2142db6662c11803d611021bdecf414b6b22",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798392613167_1854eaf20bb47d73",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-27T17:30:13.167Z",
+      "activatedAt": "2026-12-27T17:31:29.879Z"
     }
   ]
 }

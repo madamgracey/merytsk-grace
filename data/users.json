@@ -4319,6 +4319,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-27T17:30:13.167Z",
       "activatedAt": "2026-12-27T17:31:29.879Z"
+    },
+    {
+      "id": "mt_user_1798404653471_f8606f8afe6c",
+      "firstName": "Fiyin",
+      "lastName": "Fay",
+      "fullName": "Fiyin Fay",
+      "name": "Fiyin Fay",
+      "email": "edwardfiyinfoluwa@gmail.com",
+      "phone": "+23408055472485",
+      "username": "Fiyin16",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e32757ca9c6d579029cccd21f6cb20c2$ae06841661d0509d7d72740d76cc4bac57df647fec5cd5c8cfec94e679fc68426dbaa16dd94a9fc9ac791af015965f2f518bf0ac27405cb46e06deea6c433d88",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798404446298_179c71df86e07313",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-27T20:47:26.298Z",
+      "activatedAt": "2026-12-27T20:50:53.471Z"
     }
   ]
 }

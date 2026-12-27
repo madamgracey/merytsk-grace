@@ -2551,12 +2551,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "f5467924e1368af5adc30a139853e411405345422fa7ec2eb78ecce314d813d0",
       "activation": true,
       "createdAt": "2026-12-18T05:51:09.093Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T06:21:09.000Z"
+      "activationExpiresAt": "2026-12-18T06:21:09.000Z",
+      "supersededAt": "2026-12-27T23:38:20.835Z"
     },
     {
       "id": "mt_1797573535839_928356f8d8c13099",
@@ -8868,6 +8869,38 @@
       "createdAt": "2026-12-27T22:01:21.268Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-27T22:31:21.000Z"
+    },
+    {
+      "id": "mt_1798414700835_2e8ac24a99a8de1d",
+      "reference": "MVTPGC202612280038194b440371",
+      "customerName": "Breezy Godwin",
+      "firstName": "Breezy",
+      "lastName": "Godwin",
+      "fullName": "Breezy Godwin",
+      "name": "Breezy Godwin",
+      "email": "breezygodwin@gmail.com",
+      "phone": "+23407070479818",
+      "username": "breezy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$38df3235b90dd53d1ce291be4b20cbd8$35d98aa84453133e9a92286f7881d74338abc5fd4eced149163bf4c8833c8547c1b239461f8ab61b65a41c509103cf12eca593165e8d7ea633a90ee91bab1299",
+      "referredBy": "queen01",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "2351104480",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "27966def3dcae64f39b9ba6902458f85f94ddeadb3cce187579b6e8a8b5d990c",
+      "activation": true,
+      "createdAt": "2026-12-27T23:38:20.835Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-28T00:08:20.000Z"
     }
   ]
 }

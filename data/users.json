@@ -4399,6 +4399,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-28T18:30:33.405Z",
       "activatedAt": "2026-12-28T18:31:59.638Z"
+    },
+    {
+      "id": "mt_user_1798492071818_d50c0d96edb3",
+      "firstName": "Maryam",
+      "lastName": "Abubakar",
+      "fullName": "Maryam Abubakar",
+      "name": "Maryam Abubakar",
+      "email": "maryamabubakar.00642@gmail.com",
+      "phone": "+23408068244831",
+      "username": "Mimi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$05f949edfca3467dc63d96f805269930$0be9c132eaf10822eaf90b0ade53ef19b181dec4e71dadd8e0669355afa3babcff0b11db01296a2cf6e8f646d11631158e26f65f4328405098b2e51d8db9c81f",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1798491907854_e7f2d50b9d4974d0",
+      "referredBy": "netife",
+      "createdAt": "2026-12-28T21:05:07.854Z",
+      "activatedAt": "2026-12-28T21:07:51.818Z"
     }
   ]
 }

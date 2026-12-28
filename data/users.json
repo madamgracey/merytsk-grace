@@ -4339,6 +4339,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-27T20:47:26.298Z",
       "activatedAt": "2026-12-27T20:50:53.471Z"
+    },
+    {
+      "id": "mt_user_1798456620658_9433c00f40f9",
+      "firstName": "Chidera",
+      "lastName": "Margaret",
+      "fullName": "Chidera Margaret",
+      "name": "Chidera Margaret",
+      "email": "successkalu140@gmail.com",
+      "phone": "+23407036037344",
+      "username": "chichi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7bfe3d00eed51e2dd7cb64164442fb0a$f143c1ecb7805d3b04a9e2e6b2b97ef6085ab68af46371910c869ced3a5cabab6a99faafb36b79d54c11e6fa2e92a9c01e68b4ffdca558a3e5e36ad9a645bb6e",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798456421691_f6b5c3ce2207c4f4",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-28T11:13:41.691Z",
+      "activatedAt": "2026-12-28T11:17:00.658Z"
     }
   ]
 }

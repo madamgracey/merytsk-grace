@@ -21911,10 +21911,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-28T07:11:08.719Z"
+        },
+        {
+          "id": "earn_upload_1798441888561_9z4baviopy",
+          "reference": "upload_2026-12-28_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-28T07:11:29.559Z"
         }
       ],
-      "total": 7510,
-      "updatedAt": "2026-12-28T07:11:08.719Z"
+      "total": 8600,
+      "updatedAt": "2026-12-28T07:11:29.559Z"
     },
     "mt_user_1798283862618_01afb4248f98": {
       "transactions": [

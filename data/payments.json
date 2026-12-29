@@ -9358,12 +9358,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "92a7d105eefb265c50985fc89a30948e71527e98d2fbada0e30bfea9f0eed328",
       "activation": true,
       "createdAt": "2026-12-28T20:50:17.379Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-28T21:20:17.000Z"
+      "activationExpiresAt": "2026-12-28T21:20:17.000Z",
+      "supersededAt": "2026-12-29T13:44:21.540Z"
     },
     {
       "id": "mt_1798491331388_5d58a86991be88ed",
@@ -9857,6 +9858,38 @@
       "createdAt": "2026-12-29T13:29:36.060Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-29T13:59:36.000Z"
+    },
+    {
+      "id": "mt_1798551861540_89eda20bc31f60ae",
+      "reference": "MVTPGC20261229144420ab1bdd62",
+      "customerName": "Roqeeb Ajibola",
+      "firstName": "Roqeeb",
+      "lastName": "Ajibola",
+      "fullName": "Roqeeb Ajibola",
+      "name": "Roqeeb Ajibola",
+      "email": "roqeebajibola01@gmail.com",
+      "phone": "+23409161457969",
+      "username": "Roqeeb",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$633257eb5a87bce9422b31f8c5f0244b$8cd9f8942ad7bd8b9f6ca6bb14f083d5806897d71de08ac9a5f855443a271e9c99728eb9245cf1fdfa1796852f9551f540e35fdabee85a551646924e35b360c9",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "2037933937",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "a903ede9db1fd5364638b95286211907139fe3c7acea5a61695e87f678c78d90",
+      "activation": true,
+      "createdAt": "2026-12-29T13:44:21.540Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-29T14:14:21.000Z"
     }
   ]
 }

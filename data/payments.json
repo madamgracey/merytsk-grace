@@ -9852,12 +9852,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "94b608f7e0da3466a1298c3088755f68c657185cdc025f7374eca939125795f0",
       "activation": true,
       "createdAt": "2026-12-29T13:29:36.060Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-29T13:59:36.000Z"
+      "activationExpiresAt": "2026-12-29T13:59:36.000Z",
+      "supersededAt": "2026-12-29T17:21:18.769Z"
     },
     {
       "id": "mt_1798551861540_89eda20bc31f60ae",
@@ -10018,6 +10019,38 @@
       "createdAt": "2026-12-29T17:14:43.079Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-29T17:44:43.000Z"
+    },
+    {
+      "id": "mt_1798564878768_d252091ba979ec74",
+      "reference": "MVTPGC20261229182118d2e250d1",
+      "customerName": "Okon Udoh",
+      "firstName": "Okon",
+      "lastName": "Udoh",
+      "fullName": "Okon Udoh",
+      "name": "Okon Udoh",
+      "email": "okonborngreatgrace@gmail.com",
+      "phone": "+23408031603802",
+      "username": "okonudoh63",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0d2b0c732bd50814c2ac6ec6deb52b1e$e43e43a8d783d92d44cd3a15637521a0dbfc426e12e56d1ef42d3093c3b5a5419fbeca0dd5c28248df6c7fb37e6cd7369a93c3d628ad7731dad19f3af8a057d7",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "2602080060",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "0e0e9a3b6ddfbfbdb7b0c8cc7c36fbad777c7847681102962a2f958ae3e169f2",
+      "activation": true,
+      "createdAt": "2026-12-29T17:21:18.769Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-29T17:51:18.000Z"
     }
   ]
 }

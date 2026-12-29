@@ -4459,6 +4459,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-29T17:21:18.769Z",
       "activatedAt": "2026-12-29T17:24:15.715Z"
+    },
+    {
+      "id": "mt_user_1798574517439_91d3e9ab2a57",
+      "firstName": "Joy",
+      "lastName": "Maureen",
+      "fullName": "Joy Maureen",
+      "name": "Joy Maureen",
+      "email": "joymaureen14@gmail.com",
+      "phone": "+23409046213704",
+      "username": "bella",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3635ee013eb2e6b22d64d56c9590904c$35c85d2c4c00dc3dd04a60ca835b99eaec0cf09656afd8899ade32bb4f5c334d2c148e54371c4ad01a2ab0c7f7e7c1fb663e43a3e0dc92cfea5def9efecbc670",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798574178183_e2b5e26469b5892f",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-29T19:56:18.183Z",
+      "activatedAt": "2026-12-29T20:01:57.439Z"
     }
   ]
 }

@@ -4439,6 +4439,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-29T11:04:42.615Z",
       "activatedAt": "2026-12-29T11:10:11.569Z"
+    },
+    {
+      "id": "mt_user_1798565055715_4145b96fa882",
+      "firstName": "Okon",
+      "lastName": "Udoh",
+      "fullName": "Okon Udoh",
+      "name": "Okon Udoh",
+      "email": "okonborngreatgrace@gmail.com",
+      "phone": "+23408031603802",
+      "username": "okonudoh63",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0d2b0c732bd50814c2ac6ec6deb52b1e$e43e43a8d783d92d44cd3a15637521a0dbfc426e12e56d1ef42d3093c3b5a5419fbeca0dd5c28248df6c7fb37e6cd7369a93c3d628ad7731dad19f3af8a057d7",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798564878768_d252091ba979ec74",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-29T17:21:18.769Z",
+      "activatedAt": "2026-12-29T17:24:15.715Z"
     }
   ]
 }

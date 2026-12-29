@@ -22573,10 +22573,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-29T02:28:36.525Z"
+        },
+        {
+          "id": "earn_recommendation_1798511325363_ylc11aicsa",
+          "reference": "recommendation_2026-12-29_2026-12-29-product-24-132",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-29T02:28:45.768Z"
         }
       ],
-      "total": 6460,
-      "updatedAt": "2026-12-29T02:28:36.525Z"
+      "total": 7510,
+      "updatedAt": "2026-12-29T02:28:45.768Z"
     },
     "mt_user_1798404653471_f8606f8afe6c": {
       "transactions": [

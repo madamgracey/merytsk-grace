@@ -4479,6 +4479,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-29T19:56:18.183Z",
       "activatedAt": "2026-12-29T20:01:57.439Z"
+    },
+    {
+      "id": "mt_user_1798576502062_30c5d473e144",
+      "firstName": "Richard",
+      "lastName": "Dimkpa",
+      "fullName": "Richard Dimkpa",
+      "name": "Richard Dimkpa",
+      "email": "dimkparichard1@gmail.com",
+      "phone": "+23409132737222",
+      "username": "overall",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cdf03476f04fb69c4cf42c8dd19ad779$1db1cc8b27e8b4985e60bed1fbf3c5fd348ecc5e2461731c4470fd06224e7b1e70ff38182f542b85fad1f578e3dd92be3f599bbabb12f0d62e5ac718ac1ed48b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798576145656_6a64dcd31384b5f7",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-29T20:29:05.656Z",
+      "activatedAt": "2026-12-29T20:35:02.062Z"
     }
   ]
 }

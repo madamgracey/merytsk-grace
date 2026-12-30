@@ -4499,6 +4499,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-29T20:29:05.656Z",
       "activatedAt": "2026-12-29T20:35:02.062Z"
+    },
+    {
+      "id": "mt_user_1798619952304_b2ccf26056be",
+      "firstName": "Dorcas",
+      "lastName": "Abioye",
+      "fullName": "Dorcas Abioye",
+      "name": "Dorcas Abioye",
+      "email": "heritageabioye2@gmail.com",
+      "phone": "+23409012760215",
+      "username": "Dorcas",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3998fa498c6d6b0fb540a1cd1e14672b$a5f0e127574d1ce8baa24e74c96058965c7b0a3d2d088381c48aef1eb4518ba93baa539b971db2d926e9976a16d7d04b4e429b9b58e522ce62aeba383c0a6130",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798619749702_794d317616dd9f27",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-30T08:35:49.702Z",
+      "activatedAt": "2026-12-30T08:39:12.304Z"
     }
   ]
 }

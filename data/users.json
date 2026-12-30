@@ -4539,6 +4539,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-30T13:20:19.146Z",
       "activatedAt": "2026-12-30T13:24:28.164Z"
+    },
+    {
+      "id": "mt_user_1798643243447_015fc0ceae00",
+      "firstName": "Blessing",
+      "lastName": "Sunday",
+      "fullName": "Blessing Sunday",
+      "name": "Blessing Sunday",
+      "email": "blessingchidinmasunday@gmail.com",
+      "phone": "+23408169591351",
+      "username": "LadyB",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$21822a00a11eadb6d37a3f87ca7d129e$5db9ca260f97fc8a27fbb3062850aa515526b9cdff8fcb4ead44cdcc34f901925231822fa32d9d3c1d08cbc1c2527c85798f13db3a65d675cbdf0ce592968c3f",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798643111305_539c9fc7b89a489a",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-30T15:05:11.305Z",
+      "activatedAt": "2026-12-30T15:07:23.447Z"
     }
   ]
 }

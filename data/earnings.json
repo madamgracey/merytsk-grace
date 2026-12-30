@@ -23681,10 +23681,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-30T08:43:40.348Z"
+        },
+        {
+          "id": "earn_upload_1798620230591_cflbl0w6au",
+          "reference": "upload_2026-12-30_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-30T08:43:52.995Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-30T08:43:40.348Z"
+      "total": 2140,
+      "updatedAt": "2026-12-30T08:43:52.995Z"
     }
   }
 }

@@ -4519,6 +4519,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-30T08:35:49.702Z",
       "activatedAt": "2026-12-30T08:39:12.304Z"
+    },
+    {
+      "id": "mt_user_1798637068164_980ac4146da7",
+      "firstName": "Merit",
+      "lastName": "John",
+      "fullName": "Merit John",
+      "name": "Merit John",
+      "email": "meritsjohn1@gmail.com",
+      "phone": "+23407047276244",
+      "username": "meritsjohn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1d921df8558e60bf924d1917b9f00dab$6e2974911bb908abd011fec6ee2c9a3b71c74e3aef496de9911ccffdb4349cf2d363dd2571c769196a427d5c138ca3ce5944d6db43b6be167821f4cba49a6b7c",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798636819146_973a154f92492a8d",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-30T13:20:19.146Z",
+      "activatedAt": "2026-12-30T13:24:28.164Z"
     }
   ]
 }

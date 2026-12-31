@@ -9093,12 +9093,13 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "bb696c04ef7349758e8883ee9cb3950b801fb36b7aa9a7d42a5b234075edd7a3",
       "activation": true,
       "createdAt": "2026-12-28T11:38:14.629Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-28T12:08:14.000Z"
+      "activationExpiresAt": "2026-12-28T12:08:14.000Z",
+      "supersededAt": "2026-12-31T07:59:22.689Z"
     },
     {
       "id": "mt_1798460958605_bd02d99742a7c73e",
@@ -10855,6 +10856,38 @@
       "createdAt": "2026-12-31T02:47:50.953Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-31T03:17:50.000Z"
+    },
+    {
+      "id": "mt_1798703962689_909261631bd00b7d",
+      "reference": "MVTPGC2026123108592176857fb5",
+      "customerName": "Sopuruchi Best",
+      "firstName": "Sopuruchi",
+      "lastName": "Best",
+      "fullName": "Sopuruchi Best",
+      "name": "Sopuruchi Best",
+      "email": "sopuruchiojukwu4@gmail.com",
+      "phone": "+23408060364461",
+      "username": "reallbest",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fa8abcb130b56175952d32d94d39f69d$ce0c817ab8808d4e93d4c3131025c58b038d5807bbc034cd76e09c0163b461d5ed621d6d1141600113003fc908c024cecbd18914fede02097dd829161d9b2ee9",
+      "referredBy": "queen01",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0230118944",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 0,
+      "netKobo": 0,
+      "status": "pending",
+      "statusTokenHash": "30ee729a026aa960cf4113f3135a8ec3c3f5ce6ef6aa7dc7df6a3880a95dda0c",
+      "activation": true,
+      "createdAt": "2026-12-31T07:59:22.689Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-31T08:29:22.000Z"
     }
   ]
 }

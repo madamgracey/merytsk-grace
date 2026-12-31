@@ -4579,6 +4579,26 @@
       "referredBy": "queen01",
       "createdAt": "2026-12-30T15:16:59.870Z",
       "activatedAt": "2026-12-30T15:18:14.378Z"
+    },
+    {
+      "id": "mt_user_1798754295162_785bf9c96a7d",
+      "firstName": "Farawa",
+      "lastName": "Yunana",
+      "fullName": "Farawa Yunana",
+      "name": "Farawa Yunana",
+      "email": "yunanafarawa600@gamil.com",
+      "phone": "+23408164383423",
+      "username": "nazzy11",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c57cd9d49e1373100d6db3c86d9fd99e$c83803342e5823962cc5f566a2259ac74a152651728c1dd1d5cde315b91f8cac45b7e2e5afbf0e67967bee6a6886cc934b30c268a818586b06e0c440ce57e6f4",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798754091784_608915e8c3d9f75a",
+      "referredBy": "queen01",
+      "createdAt": "2026-12-31T21:54:51.784Z",
+      "activatedAt": "2026-12-31T21:58:15.162Z"
     }
   ]
 }

@@ -23741,10 +23741,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-31T00:53:36.967Z"
+        },
+        {
+          "id": "earn_upload_1798678429390_t0l7m994se",
+          "reference": "upload_2026-12-31_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-31T00:53:50.759Z"
         }
       ],
-      "total": 13970,
-      "updatedAt": "2026-12-31T00:53:36.967Z"
+      "total": 15060,
+      "updatedAt": "2026-12-31T00:53:50.759Z"
     },
     "mt_user_1798404653471_f8606f8afe6c": {
       "transactions": [

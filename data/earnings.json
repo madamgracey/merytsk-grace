@@ -1951,10 +1951,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2027-01-02T09:46:04.360Z"
+        },
+        {
+          "id": "earn_upload_1798883168670_ke3ju7ucp",
+          "reference": "upload_2027-01-02_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2027-01-02T09:46:08.829Z"
         }
       ],
-      "total": 120280,
-      "updatedAt": "2027-01-02T09:46:04.360Z"
+      "total": 121370,
+      "updatedAt": "2027-01-02T09:46:08.829Z"
     },
     "mt_user_1796979718759_d6734aa35113": {
       "transactions": [
